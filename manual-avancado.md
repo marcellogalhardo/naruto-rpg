@@ -1230,6 +1230,26 @@ O ganho máximo situa-se em **10 Pontos de Experiência por sessão**.
 
 Lembre-se sempre de que o alvo de cada dado de dez lados é o resultado **8, 9 ou 10** (com explosão nos resultados 10), sendo que **1 único sucesso é suficiente** para garantir a resolução favorável de qualquer teste fora de combate.
 
+## Regra Opcional: Danos Permanentes (Mutilações)
+Para campanhas mais sombrias e fiéis às cicatrizes do mangá (como o olho de Kakashi ou os braços perdidos de Jiraiya, Sasuke, Naruto e do Raikage), o Narrador pode usar esta regra opcional:
+
+- **Quando ocorre:** Sempre que um personagem sofrer um golpe que o leve a **0 Pontos de Vida**, ou quando o jogador escolher **evitar a morte** ao sofrer o 3º ponto de dano além de 0 Pontos de Vida em troca de uma sequela permanente.
+- **Escolha ou role 1d10** de acordo com o tipo de golpe na cena:
+
+| 1d10 | Sequela Permanente | Efeito Mecânico |
+|---|---|---|
+| 1–2 | **Olho perdido** | Sofre **−1 dado** em Percepção e em ataques à distância. Se possuir Dōjutsu, perde o poder daquele olho (e não pode usar Susanoo até receber um transplante). |
+| 3–4 | **Mão ou braço perdido** | Não empunha armas de duas mãos. Jutsus de Nível 3+ que exijam selos manuais custam **+1 ação** (exceto técnicas sem selos ou com **Controle de Chakra 5** para selos de uma mão). |
+| 5–6 | **Perna avariada ou perdida** | Movimento nunca cruza 2 zonas numa ação e sofre **−1 Defesa**. |
+| 7–8 | **Ferimento interno grave** | Perde **−1 Ponto de Vida máximo** permanente. |
+| 9–10 | **Rede de chakra danificada** | Perde **−2 Pontos de Chakra máximos** permanentes. |
+
+### Como superar ou recuperar
+- **Prótese simples (Recursos 2+):** Reduz a penalidade de perna (volta a ter Defesa normal) ou permite segurar objetos comuns, mas não faz selos manuais.
+- **Prótese de Células de Hashirama (arco de campanha / nível Kage):** Restaura braço ou perna completamente (não concede Mokuton sozinha).
+- **Cirurgia de Elite:** Um médico com **Medicina 5** e *Criação de Renascimento* (ou transplante cirúrgico) pode restaurar membros, órgãos ou olhos (para olhos de Dōjutsu, siga *Transplante de Dōjutsu* no Capítulo 2).
+- **Adaptação de Veterano:** Após sobreviver a um arco inteiro com a sequela, o jogador pode investir **6 Pontos de Experiência** para treinar seu corpo e anular a penalidade mecânica (como aprender selos com uma só mão).
+
 ---
 
 *Fim do Manual Avançado. Que a Vontade do Fogo guie a sua mesa.*
