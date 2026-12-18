@@ -723,10 +723,10 @@ No mangá, o Rinnegan é o mais raro dos Dōjutsu. Na mesa, ele respeita rigoros
 
 ### Disciplina (Níveis 1 a 5)
 - **1 — Olhos dos Seis Caminhos** (passivo): Enxerga o fluxo de chakra como o Sharingan e concede domínio das **cinco afinidades elementais**.
-- **2 — Visão Compartilhada** (passivo): Criaturas ou corpos ligados aos seus receptores negros compartilham a visão. Nenhum deles é surpreendido ou flanqueado enquanto outro enxergar o atacante.
+- **2 — Caminho Animal** (passivo): Permite invocar animais de combate de nível até o seu Nível da Disciplina sem precisar de contrato prévio (seguindo a tabela de Invocação), e concede **+1 na Vontade** contra Genjutsu.
 - **3 — Caminho Preta** (passivo): Use sua **Reação** e **2 Pontos de Chakra** contra um Ninjutsu de nível até o Nível da Disciplina menos 1: ganhe **+3 Defesa** contra ele e absorva metade do custo em Pontos de Chakra do jutsu.
 - **4 — Caminho Deva** (passivo): Desbloqueia **Banshō Ten'in** e **Shinra Tensei**.
-- **5 — Seis Caminhos** (passivo): Desbloqueia **Chibaku Tensei**. Você pode controlar até seis corpos com receptores negros (atuando como um Bando ou dividindo as suas ações).
+- **5 — Mestre dos Seis Caminhos** (passivo): Desbloqueia **Chibaku Tensei**. Uma vez por cena (2 ações, 6 Pontos de Chakra), o **Caminho Naraka** restaura **4 Pontos de Vida** em você ou em um aliado tocado.
 
 **Fraqueza — Recarga e Alvo Global:** Após conjurar qualquer técnica do Caminho Deva, você fica **1 turno inteiro** sem poder utilizar poderes do Rinnegan. Todas as grandes vilas e organizações caçam seus olhos.
 
