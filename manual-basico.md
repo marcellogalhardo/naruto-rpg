@@ -501,7 +501,7 @@ O olho. Ele vê, lê e copia. Ele não ataca: os jutsus abaixo atacam.
 - **1 — Olho Desperto** (1 Ponto de Chakra por cena): ativar é ação livre. Enquanto ativo: **+Nível da Disciplina dados** em Percepção e **+1 na Vontade** contra Genjutsu.
 - **2 — Olho que Lê** (passivo): você vê os selos antes de o jutsu sair. **Defesa +1** com o olho ativo. Você pode aprender um jutsu que **viu** sem mestre nem pergaminho, pagando os Pontos de Experiência normais.
 - **3 — Olho que Copia** (passivo): uma vez por cena, use um jutsu que viu nesta cena, de nível até **Nível da Disciplina − 1**, pagando o custo em Pontos de Chakra. Seus Genjutsus **não precisam de selos**: só do olhar.
-- **4 — Mangekyō Sharingan** (passivo): exige um **trauma** na história. Ao despertar, escolha **2 poderes únicos de Mangekyō** — **1 para o olho esquerdo e 1 para o olho direito** — entre: *Amaterasu*, *Kagutsuchi* (exige *Amaterasu* no outro olho), *Tsukuyomi*, *Kotoamatsukami*, *Kamui: Vórtice* ou *Kamui: Intangível* (que libera também *Kamui: Dimensão Selada* no mesmo olho). Um Uchiha **nunca** aprende poderes de Mangekyō além dos seus dois olhos (salvo por transplante). Despertar **ambos os olhos** libera o **Susanoo**. *Izanagi* e *Izanami* são técnicas proibidas do clã e não ocupam esses dois espaços. (Veja o **Desgaste Ocular** abaixo.)
+- **4 — Mangekyō Sharingan** (passivo): exige um **trauma** na história. Ao despertar, escolha **2 poderes únicos de Mangekyō** — **1 para o olho esquerdo e 1 para o olho direito** — entre: *Amaterasu*, *Kagutsuchi* (exige *Amaterasu* no outro olho), *Tsukuyomi*, *Kamui: Vórtice*, *Kamui: Intangível* (que libera também *Kamui: Dimensão Selada* no mesmo olho) ou *Kotoamatsukami* (**apenas com permissão do Narrador**, poder único de Shisui). Um Uchiha **nunca** aprende poderes de Mangekyō além dos seus dois olhos (salvo por transplante). Despertar **ambos os olhos** libera o **Susanoo**. *Izanagi* e *Izanami* são técnicas proibidas do clã e não ocupam esses dois espaços. (Veja o **Desgaste Ocular** abaixo.)
 - **5 — Mangekyō Eterno (Fūmetsu)** (passivo): exige os olhos de um parente de sangue. Cura todo o **Desgaste Ocular** e você não rola mais para ele.
 
 #### Desgaste Ocular
@@ -623,7 +623,7 @@ Cada vez que usar um poder do Mangekyō, role **Vigor + Vontade** (Difícil, −
 
 **Kotoamatsukami** — Nível 5 · Custo 10 Pontos de Chakra
 
-- Requisitos: Mangekyō (Sharingan 4), Genjutsu 5. Técnica lendária de Shisui Uchiha.
+- Requisitos: Mangekyō (Sharingan 4), Genjutsu 5, **permissão do Narrador**. Técnica lendária exclusiva de Shisui Uchiha.
 - Ações: 3 ações.
 - Parada: Manipulação + Genjutsu + 5 − Vontade do alvo (não exige contato visual).
 - Descrição: o Genjutsu supremo — reescreve a vontade do alvo sem que ele jamais suspeite estar sob ilusão.
