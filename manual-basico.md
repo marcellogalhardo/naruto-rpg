@@ -1791,6 +1791,14 @@ Todo ninja formado na Academia sabe estes quatro. Custo: **1 Ponto de Chakra** c
 - Descrição: um clone que parece comum — até explodir no rosto de quem o ataca.
 - Efeito: cria 1 clone real (1 Ponto de Vida). Quando é atingido ou quando você quiser (ação livre), ele explode com **+3 dados** em **área** na zona de Toque.
 
+**Clone das Sombras de Shuriken (Shuriken Kage Bunshin no Jutsu)**
+
+- Requisitos: Ninjutsu 3, Armas Ninja 2, Clone das Sombras, 1 shuriken. Técnica clássica de Hiruzen Sarutobi.
+- Ações: 2 ações.
+- Parada: Destreza + Armas Ninja + 3 − Defesa de cada alvo.
+- Descrição: uma única shuriken arremessada se multiplica em uma chuva de centenas de lâminas reais no ar.
+- Efeito: **+3 dados** em **área** em Distância Curta ou Média. Alvos atingidos perdem a Reação deste turno.
+
 **Lança de Terra (Doton: Domu)**
 
 - Requisitos: Ninjutsu 3, Terra. Técnica de defesa de Kakuzu.

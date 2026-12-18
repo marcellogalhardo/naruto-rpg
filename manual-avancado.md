@@ -70,6 +70,20 @@ No mangá, a Liberação de Madeira é rara mesmo entre os Senju: antes do níve
 - Descrição: Um colossal dragão serpentino de madeira rasteja e avança em direção ao adversário, enroscando-se em sua musculatura.
 - Efeito: Bônus de 6 dados de ataque em Distância Média. Se a técnica causar dano em Pontos de Vida, o alvo recebe a condição **Imobilizado** e perde 3 Pontos de Chakra no início de cada um dos turnos em que permanecer aprisionado.
 
+**Renascimento da Floresta Profunda (Mokuton: Jukai Kōtan)** — Nível 5 · Custo 10 Pontos de Chakra
+- Requisitos: Vitalidade Senju 5, Ninjutsu 5.
+- Ações: 3 ações.
+- Parada de dados: Raciocínio + Ninjutsu + 7 − Defesa de cada alvo.
+- Descrição: O chão racha enquanto raízes e árvores centenárias brotam aceleradamente em escala colossal, transformando o cenário em uma densa floresta viva.
+- Efeito: Cobre toda a Distância Média pela cena inteira com bônus de 7 dados em área. Oponentes atingidos recebem a condição **Imobilizado** em meio aos troncos.
+
+**Estátua dos Mil Braços Verdadeiros (Mokuton: Shinsūsenju)** — Nível 5 · Custo 10 Pontos de Chakra
+- Requisitos: Vitalidade Senju 5, Senjutsu 3, Modo Sábio ativo.
+- Ações: 3 ações.
+- Parada de dados: Destreza + Ninjutsu + 8 − Defesa de cada alvo.
+- Descrição: Uma estátua monumental de madeira com proporções montanhosas emerge exibindo milhares de braços articulados que desabam em bombardeio contínuo.
+- Efeito: Bônus de 8 dados em área cobrindo a Distância Longa, alterando permanentemente a topografia da região. Limitado a uma conjuração por sessão.
+
 ---
 
 ## Uzumaki
@@ -828,7 +842,7 @@ Estes poderes exigem as **afinidades indicadas**, **Chakra 5** (ou **Chakra 7** 
 | Junção Elemental | Natureza Rara Resultante | Origem |
 |---|---|---|
 | **Água + Vento** | Liberação de Gelo (Hyōton) | Clã **Yuki** (Capítulo 1) |
-| **Água + Terra** | Liberação de Madeira (Mokuton) | Clã **Senju** (Capítulo 1) ou Células de Hashirama abaixo |
+| **Água + Terra** | Liberação de Madeira (Mokuton) | Clã **Senju** (Capítulo 1) — ou por enxerto de Células de Hashirama abaixo |
 | **Vento + Terra** | Liberação de Magnetismo (Jiton) | Apresentado abaixo |
 | **Terra + Relâmpago** | Liberação de Explosão (Bakuton) | Apresentado abaixo |
 | **Fogo + Terra** | Liberação de Lava (Yōton) | Apresentado abaixo |
@@ -836,30 +850,10 @@ Estes poderes exigem as **afinidades indicadas**, **Chakra 5** (ou **Chakra 7** 
 
 ---
 
-## Células de Hashirama — Liberação de Madeira por Enxerto (Mokuton)
-**Requisitos:** Afinidades Água e Terra somadas a enxerto de células Senju (exige aprovação em teste de Vigor + Controle de Chakra com penalidade de 4 dados para não falecer na rejeição). Membros do clã Senju utilizam a sua própria Disciplina nativa.
+## Células de Hashirama (Implante)
+**Requisitos:** Afinidades Água e Terra, acesso às células na história e aprovação do Narrador.
 
-### Disciplina (Níveis 1 a 5)
-- **1 — Vitalidade Implantada** (passivo): O DNA de Hashirama reforça seu organismo: soma **+2 Pontos de Chakra máximos**, recupera **+1 Ponto de Vida extra por dia** e suas técnicas de Água e Terra custam 1 Ponto de Chakra a menos.
-- **2 — Resistência Vegetal** (passivo): Suas construções de madeira recebem 1 ponto extra de Defesa e somam Pontos de Vida adicionais iguais ao Nível da Disciplina.
-- **3 — Drenagem de Raízes** (passivo): Qualquer adversário atado por sua madeira perde Pontos de Chakra iguais ao Nível da Disciplina por turno.
-- **4 — Pacificação de Bestas** (passivo): Concede 3 dados adicionais em rolagens de Pressão de Chakra contra Bestas com Cauda e Jinchūriki em Manto.
-- **5 — Floresta Ancestral** (passivo): Suas técnicas de Madeira custam 2 Pontos de Chakra a menos. Desbloqueia o Renascimento da Floresta Profunda.
-
-### Técnicas
-**Renascimento da Floresta Profunda (Mokuton: Jukai Kōtan)** — Nível 5 · Custo 10 Pontos de Chakra
-- Requisitos: Liberação de Madeira 5, Ninjutsu 5.
-- Ações: 3 ações.
-- Parada de dados: Raciocínio + Ninjutsu + 7 − Defesa de cada alvo.
-- Descrição: O chão racha enquanto raízes e árvores centenárias brotam aceleradamente em escala colossal, transformando o cenário em uma densa floresta viva.
-- Efeito: Cobre toda a Distância Média pela cena inteira com bônus de 7 dados em área. Oponentes atingidos recebem a condição **Imobilizado** em meio aos troncos.
-
-**Estátua dos Mil Braços Verdadeiros (Mokuton: Shinsūsenju)** — Nível 5 · Custo 10 Pontos de Chakra
-- Requisitos: Liberação de Madeira 5, Senjutsu 3, Modo Sábio ativo.
-- Ações: 3 ações.
-- Parada de dados: Destreza + Ninjutsu + 8 − Defesa de cada alvo.
-- Descrição: Uma estátua monumental de madeira com proporções montanhosas emerge exibindo milhares de braços articulados que desabam em bombardeio contínuo.
-- Efeito: Bônus de 8 dados em área cobrindo a Distância Longa, alterando permanentemente a topografia da região. Limitado a uma conjuração por sessão.
+Não existe uma segunda Disciplina separada para o enxerto: todas as habilidades e técnicas de **Liberação de Madeira (Mokuton)** ficam unificadas na Disciplina **Vitalidade Senju** (Capítulo 1). Um ninja fora do clã Senju que receba o implante de células de Hashirama (teste de `Vigor + Controle de Chakra`, tarefa Muito Difícil com penalidade de 4 dados, para sobreviver à rejeição) ganha acesso à Disciplina **Vitalidade Senju** e a todos os **Jutsus de Madeira**, comprando níveis e técnicas normalmente com Pontos de Experiência (ocupa espaço no limite de Disciplinas).
 
 ---
 
@@ -956,12 +950,26 @@ Estes poderes exigem as **afinidades indicadas**, **Chakra 5** (ou **Chakra 7** 
 - **5 — Erupção** (passivo): Suas técnicas de Lava custam 1 Ponto de Chakra a menos e aplicam **Queimando** com 2 Pontos de Vida por turno.
 
 ### Técnicas
+**Cal Rápida (Yōton: Sekkaigyō no Jutsu)** — Nível 2 · Custo 4 Pontos de Chakra
+- Requisitos: Liberação de Lava 1, Ninjutsu 2. Técnica de Kurotsuchi.
+- Ações: 1 ação.
+- Parada de dados: Destreza + Ninjutsu + 3 − Defesa do alvo.
+- Descrição: Uma pasta vulcânica de cal expelida pela boca que endurece como cimento sobre o inimigo.
+- Efeito: Bônus de 3 dados em Distância Curta. Com 1+ sucesso, o alvo fica **Lento** (ou **Imobilizado** por 1 turno por sucesso se molhado com Água).
+
 **Bola de Lava (Yōton: Yōkai no Jutsu)** — Nível 3 · Custo 6 Pontos de Chakra
 - Requisitos: Liberação de Lava 2, Ninjutsu 3.
 - Ações: 2 ações.
 - Parada de dados: Destreza + Ninjutsu + 3 − Defesa de cada alvo.
 - Descrição: Um jato de lava ácida derrete rocha e corrói armaduras.
 - Efeito: Bônus de 3 dados em área na Distância Curta. Alvos atingidos ficam **Queimando** e perdem 1 ponto de bônus de armadura pela cena.
+
+**Fluxo de Magma (Yōton: Shakugaryūgan no Jutsu)** — Nível 4 · Custo 8 Pontos de Chakra
+- Requisitos: Liberação de Lava 3, Ninjutsu 4. Técnica de Roshi.
+- Ações: 2 ações.
+- Parada de dados: Destreza + Ninjutsu + 6 − Defesa de cada alvo.
+- Descrição: Esferas de rocha derretida disparadas em sequência rápida que incineram tudo no impacto.
+- Efeito: Bônus de 6 dados distribuídos em até **3 alvos** em Distância Média. Todos os atingidos ficam **Queimando**.
 
 **Armadura de Lava (Yōton Chakura Mōdo)** — Nível 4 · Custo 8 Pontos de Chakra
 - Requisitos: Liberação de Lava 3, Taijutsu 3.
@@ -984,27 +992,46 @@ Estes poderes exigem as **afinidades indicadas**, **Chakra 5** (ou **Chakra 7** 
 
 ### Disciplina (Níveis 1 a 5)
 - **1 — Voo da Rocha** (passivo): Você manipula o próprio peso e **voa**, cruzando até duas zonas de distância por ação de movimento.
-- **2 — Mãos de Peso** (passivo): Desbloqueia **Rocha Ultraleve / Ultrapesada**. Concede dados extras iguais a metade do Nível da Disciplina (arredondada para cima) em testes de Força para sustentar ou mover cargas colossais (como rochas gigantes e meteoros).
-- **3 — Forma Geométrica** (passivo): Desbloqueia o **Desmantelamento Atômico**.
-- **4 — Quebra-Barreiras** (passivo): Suas técnicas de Poeira destroem imediatamente qualquer barreira ou construto de chakra de nível até o seu Nível da Disciplina ao atingir.
-- **5 — Poeira Absoluta** (passivo): Suas técnicas de Poeira custam 2 Pontos de Chakra a menos.
+- **2 — Mãos de Peso** (passivo): Desbloqueia **Rocha Leve** e **Rocha Pesada**. Concede dados extras iguais a metade do Nível da Disciplina (arredondada para cima) em testes de Força para sustentar ou mover cargas colossais (como rochas gigantes e meteoros).
+- **3 — Forma Geométrica** (passivo): Desbloqueia o **Cubo de Poeira**.
+- **4 — Quebra-Barreiras** (passivo): Suas técnicas de Poeira destroem imediatamente qualquer barreira ou construto de chakra de nível até o seu Nível da Disciplina ao atingir. Desbloqueia a **Divisão Corporal**.
+- **5 — Poeira Absoluta** (passivo): Suas técnicas de Poeira custam 2 Pontos de Chakra a menos. Desbloqueia o **Pilar de Poeira**.
 
 ### Técnicas
-**Rocha Ultraleve / Ultrapesada (Doton: Chō Keijūgan / Kajūgan)** — Nível 3 · Custo 6 Pontos de Chakra
+**Rocha Leve (Doton: Keijūgan no Jutsu)** — Nível 2 · Custo 4 Pontos de Chakra
+- Requisitos: Liberação de Poeira 2, Ninjutsu 2, alcance de Toque.
+- Ações: 1 ação.
+- Parada de dados: Nenhuma.
+- Descrição: Você remove quase todo o peso de um aliado ou objeto gigante ao toque.
+- Efeito: Por 1 cena, um aliado tocado ganha **voo** (cruza 2 zonas por movimento) e **+1 Defesa**, ou um objeto gigante torna-se leve o suficiente para ser erguido com uma mão.
+
+**Rocha Pesada (Doton: Kajūgan no Jutsu)** — Nível 3 · Custo 6 Pontos de Chakra
 - Requisitos: Liberação de Poeira 2, Ninjutsu 3, alcance de Toque.
 - Ações: 2 ações.
-- Parada de dados: Destreza + Ninjutsu + 4 − Defesa do alvo (se hostil) ou nenhuma (em aliado ou objeto).
-- Descrição: Você remove ou multiplica o peso de quem toca — fazendo um gigante flutuar ou esmagando um adversário contra o solo.
-- Efeito: Escolha um modo por 1 cena (ou 1 turno por sucesso contra inimigos):
-  - **Ultraleve:** Um aliado ou objeto fica quase sem peso; o aliado ganha **voo** (cruza 2 zonas por movimento) e **+1 Defesa**.
-  - **Ultrapesada:** O inimigo fica **Imobilizado** (ou **Lento** com 1 sucesso) pelo peso esmagador; seus próprios golpes corporais com o braço pesado ganham **+3 dados**.
+- Parada de dados: Destreza + Ninjutsu + 4 − Defesa do alvo.
+- Descrição: Você multiplica o peso do inimigo ou do próprio punho no instante do golpe.
+- Efeito: Bônus de 4 dados em Toque. Com 1 sucesso, o alvo fica **Lento** por 1 turno por sucesso; com 2+ sucessos, fica **Imobilizado** pelo peso esmagador.
 
-**Desmantelamento Atômico (Jinton: Genkai Hakuri no Jutsu)** — Nível 5 · Custo 10 Pontos de Chakra
-- Requisitos: Liberação de Poeira 3, Ninjutsu 5.
+**Cubo de Poeira (Jinton: Genkai Hakuri — Cubo)** — Nível 4 · Custo 8 Pontos de Chakra
+- Requisitos: Liberação de Poeira 3, Ninjutsu 4.
+- Ações: 2 ações.
+- Parada de dados: Destreza + Ninjutsu + 6 − Defesa do alvo.
+- Descrição: Um cubo de luz branca se expande ao redor do alvo, reduzindo matéria e barreiras a pó.
+- Efeito: Bônus de 6 dados em Distância Curta ou Média. Destrói qualquer barreira ou armadura de chakra de nível até 4 que proteja o alvo.
+
+**Divisão Corporal (Bunretsu no Jutsu)** — Nível 4 · Custo 8 Pontos de Chakra
+- Requisitos: Liberação de Poeira 4, Ninjutsu 4. Técnica secreta de Mū.
+- Ações: 2 ações.
+- Parada de dados: Nenhuma.
+- Descrição: Você divide fisicamente o próprio corpo em duas metades reais e independentes.
+- Efeito: Por 1 cena, cria uma segunda metade real de você dividindo seus Pontos de Vida e Pontos de Chakra atuais ao meio. Ambas agem com suas próprias ações (mas cada metade só usa jutsus até Nível 4 enquanto dividida). Se uma metade sobreviver, você não morre.
+
+**Pilar de Poeira (Jinton: Genkai Hakuri — Pilar)** — Nível 5 · Custo 10 Pontos de Chakra
+- Requisitos: Liberação de Poeira 5, Ninjutsu 5.
 - Ações: 3 ações.
 - Parada de dados: Destreza + Ninjutsu + 8 − Defesa de cada alvo.
-- Descrição: Um cubo ou cone de luz branca entre as mãos reduz matéria e barreiras a pó microscópico.
-- Efeito: Bônus de 8 dados em área (linha até Distância Média ou zona de Distância Curta). Destrói barreiras de chakra (como Susanoo ou Parede de Terra) na área atingida. Limitado a uma utilização por cena.
+- Descrição: Um cilindro colossal de luz branca varre o campo em linha reta, pulverizando tudo pela frente.
+- Efeito: Bônus de 8 dados em **área** (linha até Distância Longa). Destrói barreiras de chakra (como Susanoo ou Parede de Terra) na linha atingida.
 
 ---
 
