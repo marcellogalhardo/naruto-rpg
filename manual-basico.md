@@ -1118,6 +1118,14 @@ Técnicas de Kenjutsu são Taijutsu: custam Pontos de Chakra igual ao nível.
 - Descrição: abrir o olho da mente para rastrear assinaturas e flutuações de chakra em tempo real.
 - Efeito: você localiza o número exato de shinobis e a direção de cada um até Distância Longa por 1 cena.
 
+**Ocultar Assinatura (Chakura Inpei)** — Nível 2 · Custo 4 Pontos de Chakra
+
+- Requisitos: Sensor 2, Controle de Chakra 3. Técnica de Karin e Mū.
+- Ações: 1 ação.
+- Parada: Controle de Chakra + Furtividade.
+- Descrição: você apaga completamente a própria presença de chakra.
+- Efeito: por 1 cena, Sensores e Byakugan não detectam seu chakra (até você conjurar um jutsu ofensivo).
+
 **Mapa Mental (Kanchi)** — Nível 3 · Custo 6 Pontos de Chakra
 
 - Requisitos: Sensor 2, Ninjutsu 2.
@@ -1149,6 +1157,22 @@ Técnicas de Kenjutsu são Taijutsu: custam Pontos de Chakra igual ao nível.
 **Fraqueza:** em combate aberto (alvo vê você), você perde todos os bônus.
 
 ### Técnicas
+
+**Camuflagem Óptica (Meisaigakure no Jutsu)** — Nível 2 · Custo 4 Pontos de Chakra
+
+- Requisitos: Sombra 1, Ninjutsu 2. Técnica de infiltração de Iwa.
+- Ações: 1 ação.
+- Parada: Destreza + Furtividade.
+- Descrição: o chakra dobra a luz ao redor do corpo até você se misturar ao cenário.
+- Efeito: por 1 cena (enquanto não atacar), você fica quase invisível e ganha **+3 dados** em Furtividade. Sensores ainda detectam seu chakra.
+
+**Assassinato Silencioso (Muon Satsujin no Jutsu)** — Nível 3 · Custo 6 Pontos de Chakra
+
+- Requisitos: Sombra 2, Furtividade 3. Técnica clássica de Zabuza e dos espadachins de Kiri.
+- Ações: 1 ação.
+- Parada: Destreza + Armas Ninja + 4 − Defesa do alvo.
+- Descrição: você se move sem emitir um único som guiado apenas pela respiração da vítima.
+- Efeito: dentro de névoa, fumaça ou escuridão, você ignora penalidades visuais e golpeia em Toque com **+4 dados**; o alvo não pode usar Esquiva ativa contra este ataque.
 
 **Mesclar na Sombra (Kage Kakure)** — Nível 3 · Custo 6 Pontos de Chakra
 
@@ -1447,6 +1471,30 @@ Todo ninja formado na Academia sabe estes quatro. Custo: **1 Ponto de Chakra** c
 - Descrição: a pele se cobre de uma couraça mineral.
 - Efeito: por 1 cena, **+2 Defesa**, e **−1 dado** em Destreza e Furtividade.
 
+**Submersão no Solo (Doton: Moguragakure no Jutsu)**
+
+- Requisitos: Ninjutsu 2, Terra.
+- Ações: 1 ação.
+- Parada: Destreza + Furtividade.
+- Descrição: você transforma a terra em areia fina ao redor do corpo e desliza por baixo do solo.
+- Efeito: você se move invisível sob a terra por 1 zona por ação e ganha **+2 dados** para emboscar um alvo de surpresa.
+
+**Agulhas de Jizō (Ninpō: Hari Jizō)**
+
+- Requisitos: Ninjutsu 2, Controle de Chakra 2. Técnica defensiva de Jiraiya.
+- Ações: Reação (ou 1 ação).
+- Parada: nenhuma.
+- Descrição: seus cabelos crescem e endurecem como espinhos de aço envolvendo todo o corpo.
+- Efeito: até o início do próximo turno, **+3 Defesa**; inimigos que atacarem você em Toque perdem **1 Ponto de Vida**.
+
+**Bala Flamejante (Katon: Endan)**
+
+- Requisitos: Ninjutsu 2, Fogo. Técnica de Jiraiya.
+- Ações: 1 ação.
+- Parada: Destreza + Ninjutsu + 3 − Defesa do alvo.
+- Descrição: óleo inflamado disparado da boca em uma esfera rápida de fogo denso.
+- Efeito: **+3 dados** em Distância Média. Aplica **Queimando**.
+
 **Projéteis de Fogo do Dragão (Katon: Ryūka no Dan)**
 
 - Requisitos: Ninjutsu 2, Fogo.
@@ -1647,7 +1695,23 @@ Todo ninja formado na Academia sabe estes quatro. Custo: **1 Ponto de Chakra** c
 - Ações: 2 ações.
 - Parada: Raciocínio + Ninjutsu.
 - Descrição: invocação de animal de combate através de círculo de sangue no chão.
-- Efeito: por 1 cena, animal aliado com **Defesa 5**, **Pontos de Vida 12** e ataque de **7 dados** agindo na sua Iniciativa.
+- Efeito: por 1 cena, animal aliado com **Defesa 5**, **Pontos de Vida 12** e ataque de **7 dados** agindo na sua Iniciativa. *(Regras completas de tribos e evolução da Disciplina Invocação estão no [Manual Avançado](./manual-avancado.md).)*
+
+**Clone de Relâmpago (Raiton: Kage Bunshin)**
+
+- Requisitos: Ninjutsu 3, Relâmpago, Clone das Sombras. Técnica de Kakashi.
+- Ações: 2 ações.
+- Parada: nenhuma.
+- Descrição: um clone das sombras carregado de eletricidade pura.
+- Efeito: cria 1 clone real (1 Ponto de Vida). Quando destruído por um ataque em Toque, descarrega eletricidade: o atacante sofre `Destreza + Ninjutsu + 3 − Defesa` e, com 1+ sucesso, fica **Paralisado** por 1 turno.
+
+**Corrente de Vento (Fūton: Kazekiri no Jutsu)**
+
+- Requisitos: Ninjutsu 3, Vento.
+- Ações: 2 ações.
+- Parada: Destreza + Ninjutsu + 4 − Defesa do alvo.
+- Descrição: rajada concentrada em lâmina invisível feita para fatiar barreiras e alvos à distância.
+- Efeito: **+4 dados** em Distância Média. Destrói barreiras de nível até 3 se causar 2+ sucessos.
 
 **Clone Explosivo (Bunshin Daibakuha)**
 
@@ -1754,6 +1818,38 @@ Todo ninja formado na Academia sabe estes quatro. Custo: **1 Ponto de Chakra** c
 - Parada: Destreza + Ninjutsu + 6 − Defesa do alvo.
 - Descrição: estacas afiadas brotam do solo abaixo dos pés do oponente.
 - Efeito: **+6 dados** em Distância Curta ou Média. Com 3+ Pontos de Vida causados, o alvo fica **Imobilizado**.
+
+**Pântano do Submundo (Doton: Yomi Numa)**
+
+- Requisitos: Ninjutsu 4, Terra. Técnica clássica de Jiraiya.
+- Ações: 2 ações.
+- Parada: Raciocínio + Ninjutsu + 5 − Defesa de cada alvo.
+- Descrição: o chão de toda a zona se dissolve em lama funda capaz de engolir invocações gigantes.
+- Efeito: transforma a Distância Média em pântano por 1 cena. Alvos que sofrerem 1+ sucesso ficam **Imobilizados** (escapar exige Força + Atletismo, Difícil −2 dados) e perdem **1 Ponto de Vida** por turno afundando.
+
+**Onda Cortante de Água (Suiton: Suidanha)**
+
+- Requisitos: Ninjutsu 4, Água. Técnica de Tobirama.
+- Ações: 2 ações.
+- Parada: Destreza + Ninjutsu + 6 − Defesa do alvo.
+- Descrição: um fio de água em pressão extrema capaz de fatiar rocha e troncos colossais.
+- Efeito: **+6 dados** em Distância Média. Destrói barreiras de nível até 4 se causar 3+ sucessos.
+
+**Pantera Negra (Raiton: Kuropansa)**
+
+- Requisitos: Ninjutsu 4, Relâmpago. Técnica de Darui (Kumo).
+- Ações: 2 ações.
+- Parada: Destreza + Ninjutsu + 5 − Defesa de cada alvo.
+- Descrição: relâmpagos negros tomam a forma de uma pantera que salta eletrocutando grupos inteiros.
+- Efeito: **+5 dados** em **área** em Distância Média. Todos os atingidos **perdem a Reação** deste turno (em terreno molhado, ficam também **Lentos** por 1 turno).
+
+**Grande Esfera de Vácuo (Fūton: Shinkū Taigyoku)**
+
+- Requisitos: Ninjutsu 4, Vento. Técnica de Danzō.
+- Ações: 2 ações.
+- Parada: Destreza + Ninjutsu + 5 − Defesa de cada alvo.
+- Descrição: uma esfera massiva de ar comprimido que explode em ondas cortantes.
+- Efeito: **+5 dados** em **área** em Distância Média. Empurra os atingidos para a zona seguinte.
 
 **Clones das Sombras Múltiplos (Tajū Kage Bunshin no Jutsu)**
 
@@ -2109,6 +2205,14 @@ Selos usam **Inteligência + Fuinjutsu**. Cura usa **Inteligência + Medicina**.
 - Parada: Inteligência + Medicina (toque).
 - Descrição: manto verde de chakra sobre a mão que regenera tecido muscular e estanca ferimentos.
 - Efeito: em Toque, cada sucesso cura **1 Ponto de Vida** (com Medicina 4, cura +2 Pontos de Vida adicionais). Não regenera membros decepados nem desgaste de Portões.
+
+**Estabilização Rápida (Chiyū no Te)**
+
+- Requisitos: Medicina 1.
+- Ações: 1 ação.
+- Parada: Inteligência + Medicina (toque).
+- Descrição: pressão exata nos canais de chakra para estancar hemorragias e estabilizar aliados caídos.
+- Efeito: em Toque, com 1+ sucesso estabiliza um aliado com 0 Pontos de Vida (evitando morte) e remove a condição **Abalado** ou **Queimando**.
 
 **Etiqueta Explosiva (Kibaku Fuda)**
 

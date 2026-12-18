@@ -594,6 +594,34 @@ O vínculo espiritual e contratual estabelecido entre o shinobi e um clã animal
 - Descrição: O sapo gigante cospe uma torrente densa de óleo que é inflamada pelo sopro de fogo do ninja.
 - Efeito: Bônus de 6 dados em área cobrindo a Distância Média. Aplica a condição **Queimando** severa (perda de 2 Pontos de Vida por turno).
 
+**Estômago de Sapo (Kuchiyose: Gamaguchi Shibari)** — Nível 4 · Custo 8 Pontos de Chakra
+- Requisitos: Invocação 4 (Sapos), Ninjutsu 4. Técnica de Jiraiya.
+- Ações: 2 ações.
+- Parada de dados: Raciocínio + Ninjutsu + 5 − Defesa de cada alvo.
+- Descrição: Você invoca o esôfago de um sapo gigante das montanhas ao redor da sala ou corredor.
+- Efeito: Envolve toda a Distância Curta por 1 cena. Alvos que sofrerem 1+ sucesso ficam **Imobilizados** pelas paredes orgânicas e perdem **1 Ponto de Vida** por turno. Romper a parede exige causar 12 Pontos de Vida de dano (Defesa 4) ou um jutsu de Nível 5.
+
+**Mãos de Serpentes Ocultas (Sen'ei Jashu)** — Nível 2 · Custo 4 Pontos de Chakra
+- Requisitos: Invocação 1 (Serpentes), Ninjutsu 2. Técnica de Orochimaru e Anko.
+- Ações: 1 ação.
+- Parada de dados: Destreza + Ninjutsu + 3 − Defesa do alvo.
+- Descrição: Serpentes saltam diretamente das mangas para morder e prender o adversário.
+- Efeito: Bônus de 3 dados em Distância Curta. Com 2+ sucessos, o alvo fica **Imobilizado** por 1 turno e sofre veneno de Qualidade 2.
+
+**Onda de Dez Mil Cobras (Mandara no Jin)** — Nível 4 · Custo 8 Pontos de Chakra
+- Requisitos: Invocação 4 (Serpentes), Ninjutsu 4. Técnica de Orochimaru.
+- Ações: 2 ações.
+- Parada de dados: Destreza + Ninjutsu + 5 − Defesa de cada alvo.
+- Descrição: Um rio vivo de milhares de serpentes com lâminas nas bocas varre o campo de batalha.
+- Efeito: Bônus de 5 dados em área na Distância Curta. Quem sofrer dano fica **Envenenado** (Qualidade 3) e **Lento** por 1 turno.
+
+**Cura em Rede de Katsuyu (Katsuyu: Mōryōka)** — Nível 4 · Custo 8 Pontos de Chakra
+- Requisitos: Invocação 4 (Lesmas), Medicina 4, Katsuyu presente. Técnica de Tsunade e Sakura.
+- Ações: 2 ações (ou Reação para proteger aliados).
+- Parada de dados: Inteligência + Medicina.
+- Descrição: Katsuyu divide-se em centenas de lesmas menores que se acoplam aos aliados para curar e proteger o grupo inteiro.
+- Efeito: Distribua **2 Pontos de Vida curados por sucesso** entre quaisquer aliados na cena (até Distância Longa). Como **Reação**, Katsuyu envolve os aliados e concede **+3 Defesa** contra 1 ataque em área.
+
 ---
 
 ## Mestre de Marionetes (Kugutsu)
@@ -746,6 +774,13 @@ Técnicas únicas ou proibidas do mangá (como as artes da Akatsuki). Não são 
 - Parada de dados: Destreza + Taijutsu + 5 − Defesa do alvo.
 - Descrição: Fios negros costuram sua carne, esticam seus membros e abrigam corações roubados.
 - Efeito: Seus ataques corporais alcançam até **Distância Curta** e você costura membros cortados (seus ou de aliados) com 2 ações. Fora de combate, você pode armazenar até **4 corações extras** de ninjas derrotados: cada coração concede **+1 afinidade elemental** da vítima e, ao cair a 0 Pontos de Vida, um coração é destruído para você retornar imediatamente com **4 Pontos de Vida**.
+
+**Troca de Pele Estilo Orochimaru (Orochimaru-ryū no Kawarimi no Jutsu)** — Nível 4 · Custo 8 Pontos de Chakra
+- Requisitos: Ninjutsu 4, Invocação 3 (Serpentes) ou permissão do Narrador. Técnica de sobrevivência de Orochimaru.
+- Ações: Reação (ou 2 ações).
+- Parada de dados: Nenhuma.
+- Descrição: O shinobi regurgita um novo corpo intacto pela boca, deixando a pele ferida e envenenada para trás.
+- Efeito: Uma vez por cena, anula **um ataque** (mesmo em área ou mortal) ou remove todas as condições e venenos ativos, recuperando **4 Pontos de Vida**. Consome 8 Pontos de Chakra adicionais se usada como Reação contra dano fatal.
 
 **Reencarnação Impura (Kuchiyose: Edo Tensei)** — Nível 5 · Custo 10 Pontos de Chakra
 - Requisitos: Fuinjutsu 5, Medicina 4, DNA do morto, 1 sacrifício vivo, **só Narrador**. Arte criada por Tobirama e usada por Orochimaru e Kabuto.
