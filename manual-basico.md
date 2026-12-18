@@ -501,7 +501,7 @@ O olho. Ele vê, lê e copia. Ele não ataca: os jutsus abaixo atacam.
 - **1 — Olho Desperto** (1 Ponto de Chakra por cena): ativar é ação livre. Enquanto ativo: **+Nível da Disciplina dados** em Percepção e **+1 na Vontade** contra Genjutsu.
 - **2 — Olho que Lê** (passivo): você vê os selos antes de o jutsu sair. **Defesa +1** com o olho ativo. Você pode aprender um jutsu que **viu** sem mestre nem pergaminho, pagando os Pontos de Experiência normais.
 - **3 — Olho que Copia** (passivo): uma vez por cena, use um jutsu que viu nesta cena, de nível até **Nível da Disciplina − 1**, pagando o custo em Pontos de Chakra. Seus Genjutsus **não precisam de selos**: só do olhar.
-- **4 — Mangekyō Sharingan** (passivo): exige um **trauma** na história. Libera os **Jutsus de Mangekyō** (veja o **Desgaste Ocular** abaixo).
+- **4 — Mangekyō Sharingan** (passivo): exige um **trauma** na história. Ao despertar, escolha **2 poderes únicos de Mangekyō** — **1 para o olho esquerdo e 1 para o olho direito** — entre: *Amaterasu*, *Kagutsuchi* (exige *Amaterasu* no outro olho), *Tsukuyomi*, *Kotoamatsukami*, *Kamui: Vórtice* ou *Kamui: Intangível* (que libera também *Kamui: Dimensão Selada* no mesmo olho). Um Uchiha **nunca** aprende poderes de Mangekyō além dos seus dois olhos (salvo por transplante). Despertar **ambos os olhos** libera o **Susanoo**. *Izanagi* e *Izanami* são técnicas proibidas do clã e não ocupam esses dois espaços. (Veja o **Desgaste Ocular** abaixo.)
 - **5 — Mangekyō Eterno (Fūmetsu)** (passivo): exige os olhos de um parente de sangue. Cura todo o **Desgaste Ocular** e você não rola mais para ele.
 
 #### Desgaste Ocular
@@ -557,6 +557,14 @@ Cada vez que usar um poder do Mangekyō, role **Vigor + Vontade** (Difícil, −
 - Descrição: as chamas negras do céu. Queimam até acabar o que tocam.
 - Efeito: **+8 dados** e o alvo fica **Queimando por 2 Pontos de Vida** (em vez de 1) por turno. Água não apaga: só Selar Fogo (capítulo 6) ou arrancar a parte queimada. Desgaste Ocular.
 
+**Liberação de Chama: Kagutsuchi (Enton: Kagutsuchi)** — Nível 5 · Custo 10 Pontos de Chakra (4 Pontos de Chakra se já houver Amaterasu ativo)
+
+- Requisitos: Mangekyō (Sharingan 4), Ninjutsu 5, Amaterasu no outro olho. Poder do olho direito de Sasuke Uchiha.
+- Ações: 2 ações (ataque) / Reação (escudo) / Livre (apagar).
+- Parada: Destreza + Ninjutsu + 7 − Defesa de cada alvo (no modo ataque).
+- Descrição: o olho molda as chamas negras do Amaterasu em espadas, lanças, flechas ou uma couraça flamejante.
+- Efeito: escolha um modo ao usar: **Moldar Ataque** (`+7 dados` em área na Distância Curta, aplicando **Queimando por 2 Pontos de Vida**), **Escudo de Chamas Negras** (Reação: `+3 Defesa` contra 1 ataque; quem atacar em Toque sofre **Queimando por 2 Pontos de Vida**), ou **Extinguir** (ação livre: apaga chamas do Amaterasu em aliados ou objetos). Desgaste Ocular.
+
 **Tsukuyomi** — Nível 5 · Custo 10 Pontos de Chakra
 
 - Requisitos: Mangekyō (Sharingan 4), Genjutsu 5, contato visual.
@@ -567,7 +575,7 @@ Cada vez que usar um poder do Mangekyō, role **Vigor + Vontade** (Difícil, −
 
 **Susanoo** — Nível 5 · Custo 10 Pontos de Chakra (+4 Pontos de Chakra por turno)
 
-- Requisitos: Mangekyō (Sharingan 4), Ninjutsu 5, Amaterasu e Tsukuyomi.
+- Requisitos: Mangekyō (Sharingan 4), Ninjutsu 5, ambos os olhos despertos (seus 2 poderes de Mangekyō).
 - Ações: 3 ações.
 - Parada: Destreza + Ninjutsu + 8 − Defesa do alvo para atacar.
 - Descrição: um guerreiro de chakra ao redor do corpo. Escudo e espada ao mesmo tempo.
