@@ -1140,6 +1140,14 @@ Técnicas de Kenjutsu são Taijutsu: custam Pontos de Chakra igual ao nível.
 
 ### Técnicas
 
+**Toque Sensorial no Solo (Kanchi no Jutsu)** — Nível 1 · Custo 2 Pontos de Chakra
+
+- Requisitos: Sensor 1. Técnica clássica de Tobirama Senju.
+- Ações: 1 ação.
+- Parada: Percepção + Prontidão.
+- Descrição: você encosta os dedos no chão e lê a rede de chakra que vibra pelo terreno a quilômetros de distância.
+- Efeito: com 1+ sucesso, detecta até **Distância Extrema** o número exato de ninjas se aproximando, quais deles são Sensores, a distância aproximada de cada grupo e se há assinaturas conhecidas (como clãs famosos ou chakra de Besta com Cauda).
+
 **Olho da Mente de Kagura (Kagura Shingan)** — Nível 2 · Custo 4 Pontos de Chakra
 
 - Requisitos: Sensor 1, Controle de Chakra 2.
@@ -1695,6 +1703,14 @@ Todo ninja formado na Academia sabe estes quatro. Custo: **1 Ponto de Chakra** c
 - Descrição: míssil de água moldado como tubarão que salta na direção do alvo.
 - Efeito: **+4 dados** em Distância Média. Quem sofrer dano fica **Lento** por 1 turno.
 
+**Cinco Tubarões Famintos (Suiton: Goshokuzame)**
+
+- Requisitos: Ninjutsu 3, Água, alvo na água ou terreno alagado. Técnica de Kisame Hoshigaki.
+- Ações: 2 ações.
+- Parada: Destreza + Ninjutsu + 4 − Defesa do alvo.
+- Descrição: cinco tubarões de água surgem ao mesmo tempo e rasgam quem tenta escapar da água.
+- Efeito: **+4 dados** em Distância Curta. Se causar dano em um alvo na água, ele fica **Imobilizado** por 1 turno.
+
 **Cão Elétrico (Raiton: Raijū Tsuiga)**
 
 - Requisitos: Ninjutsu 3, Relâmpago, Controle de Chakra 3.
@@ -1954,6 +1970,14 @@ Todo ninja formado na Academia sabe estes quatro. Custo: **1 Ponto de Chakra** c
 - Parada: Destreza + Ninjutsu + 8 − Defesa do alvo.
 - Descrição: um tubarão gigante de água que devora o chakra dos jutsus lançados contra ele para crescer ainda mais.
 - Efeito: **+8 dados** em Distância Média. Se colidir com um Ninjutsu inimigo de nível até 4, absorve a técnica inimiga e você recupera metade do custo em Pontos de Chakra dela.
+
+**Dança da Prisão do Tubarão d'Água (Suiton: Suirō Sameodori no Jutsu)**
+
+- Requisitos: Ninjutsu 5, Água, Grande Onda Explosiva, Chakra 9. Técnica de Kisame Hoshigaki.
+- Ações: 3 ações.
+- Parada: nenhuma.
+- Descrição: uma cúpula colossal de água envolve o campo inteiro e se move mantendo você sempre no centro.
+- Efeito: por 1 cena, cria um domo de água cobrindo até Distância Média que acompanha seu movimento. Inimigos dentro que não respirem na água ficam **Lentos** e perdem **1 Ponto de Vida por turno** (afogamento). Na água, você cruza 2 zonas por movimento e ganha **+2 dados** em ataques em Toque.
 
 **Mar de Chamas (Katon: Hi no Umi)**
 

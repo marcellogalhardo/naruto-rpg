@@ -1083,7 +1083,7 @@ Artefatos consistem em armamentos e relíquias lendárias de **Qualidade 5**. El
 - Requisitos: Chakra 7, Armas Ninja 3. A arma manifesta senciência própria e repele portadores indesejados através de espinhos no cabo.
 - Parada de dados: Destreza + Armas Ninja + 4 − Defesa do alvo.
 - Descrição: Uma criatura em formato de montante envolta em faixas que dilacera através de escamas predatórias e se alimenta da energia dos inimigos.
-- Efeito: Bônus de 4 dados em Toque. A cada acerto que cause dano, o alvo perde Pontos de Chakra equivalentes aos sucessos obtidos, e o portador recupera metade desse valor. Como Reação, o ninja pode interceptar um Ninjutsu somando 2 pontos à sua Defesa e absorvendo metade do custo de Pontos de Chakra gasto pelo agressor na técnica.
+- Efeito: Bônus de 4 dados em Toque. A cada acerto que cause dano, o alvo perde Pontos de Chakra equivalentes aos sucessos obtidos, e o portador recupera metade desse valor. Como Reação, o ninja pode interceptar um Ninjutsu somando 2 pontos à sua Defesa e absorvendo metade do custo de Pontos de Chakra gasto pelo agressor na técnica. **Fusão com Samehada:** gastando 2 ações e 6 Pontos de Chakra, você se funde à espada por 1 cena — respira debaixo d'água, sente chakra dentro da água (como Sensor 2), cruza 2 zonas por movimento submerso e drena **+2 Pontos de Chakra** adicionais por golpe.
 
 **Agulha de Costura (Nuibari)**
 - Requisitos: Destreza 4, Armas Ninja 3.
