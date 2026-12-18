@@ -1103,8 +1103,8 @@ Artefatos consistem em armamentos e relíquias lendárias de **Qualidade 5**. El
 **Cutelo Decapitador (Kubikiribōchō)**
 - Requisitos: Força 4, Armas Ninja 3.
 - Parada de dados: Destreza + Armas Ninja + 5 − Defesa do alvo.
-- Descrição: A gigantesca espada lâmina-larga de Zabuza Momochi, dotada do poder de absorver o ferro do sangue das vítimas para se regenerar e jamais perder o fio.
-- Efeito: **+5 dados** em Toque (a lâmina de corte bruto mais pesada das Sete Espadas) e pode ser arremessada até Distância Curta. A lâmina larga concede **+1 Defesa** e **nunca quebra** enquanto houver sangue em combate. Contra alvos **Feridos Graves** (3 Pontos de Vida ou menos), **Caídos** ou **Imobilizados**, ganha **+1 dado adicional** (golpe de execução); sempre que causar dano em alvo com sangue, você recupera **1 Ponto de Chakra**.
+- Descrição: A gigantesca espada lâmina-larga de Zabuza Momochi, capaz de absorver o ferro do sangue das vítimas para reconstruir a própria lâmina se for rachada ou quebrada.
+- Efeito: **+5 dados** em Toque (o maior corte bruto entre as Sete Espadas, sem a penalidade de Defesa de uma Zanbatō comum) e pode ser arremessada até Distância Curta. A lâmina larga concede **+1 Defesa**. **Decapitação:** contra alvos **Feridos Graves** (3 Pontos de Vida ou menos), **Caídos** ou **Imobilizados**, soma **+1 dado adicional**. Se a lâmina for quebrada em combate (por técnicas ou artefatos como o Racha-Elmo), volta ao formato inteiro assim que causar dano em um alvo com sangue.
 
 **Pele de Tubarão (Samehada)**
 - Requisitos: Chakra 7, Armas Ninja 3. A arma manifesta senciência própria e repele portadores indesejados através de espinhos no cabo.
