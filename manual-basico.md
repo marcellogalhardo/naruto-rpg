@@ -263,8 +263,8 @@ O **Chakra** (1 a 10) é a medida do poder do ninja. Ele limita o nível máximo
 
 Além de pagar jutsus, você usa seus **Pontos de Chakra** para forçar seus limites físicos e mentais:
 
-- **Impulso (+dados na parada):** antes de rolar qualquer ação, gaste **1 Ponto de Chakra por +1 dado** na parada. Máximo de dados extras por ação = **Controle de Chakra**.
-- **Resistência (+Defesa ou +Vontade):** ao receber um ataque físico ou mental, você pode gastar **1 Ponto de Chakra** para somar **+1 à sua Defesa ou Vontade** contra aquele ataque específico (máximo = Controle de Chakra).
+- **Impulso (+dados na parada):** antes de rolar qualquer ação, gaste **1 Ponto de Chakra por +1 dado** na parada. Máximo de dados extras por ação = **metade do Controle de Chakra** (arredondado para cima, máximo +3).
+- **Resistência (+Defesa ou +Vontade):** ao receber um ataque físico ou mental, você pode gastar **1 Ponto de Chakra** para somar **+1 à sua Defesa ou Vontade** contra aquele ataque específico (mesmo limite: metade do Controle de Chakra, máximo +3).
 - **Escudo Reativo de Chakra (Barreira de Fluxo):** quando sofrer dano físico ou de jutsu elemental que supere a sua Defesa, você pode gastar a sua **Reação** para repelir o choque com a circulação da rede de chakra. Gaste **1 Ponto de Chakra por Ponto de Vida anulado diretamente**, até o limite do seu **Controle de Chakra** (por exemplo, ao tomar 4 Pontos de Vida de dano com Controle de Chakra 3, gaste a Reação e 3 Pontos de Chakra para absorver 3 Pontos de Vida, sofrendo apenas 1 Ponto de Vida na ficha).
 - **Último fôlego:** quando cair a **0 Pontos de Vida (Incapacitado)**, gaste **3 Pontos de Chakra** para agir mais 1 turno antes de cair.
 
@@ -314,7 +314,7 @@ Estes três valores são **fixos** na sua ficha. Eles nunca exigem rolagem reati
 
 A Defesa une sua esquiva, seu vigor e sua armadura num único número que reduz a parada de dados dos ataques físicos e elementais contra você.
 
-**Defesa = (maior entre Destreza e Vigor + Esquiva) ÷ 2 (arredonde para cima) + armadura + poderes.**
+**Defesa = ((maior entre Destreza e Vigor) + Esquiva) ÷ 2 (arredonde para cima) + armadura + poderes.**
 
 - **Sem perfuração de defesa:** nenhum golpe, arma ou jutsu ignora a Defesa do alvo. A Defesa protege contra danos físicos e Ninjutsus.
 - **Sem pilhas:** os bônus **temporários** (Defesa Total, Esquiva ativa, jutsus defensivos) **não se somam entre si**: contra cada ataque, vale **só o maior**.
@@ -366,7 +366,7 @@ Cada sucesso (8+) nos dados rolados tira **1 Ponto de Vida** do alvo.
 | Pontos de Vida | 7 + Vigor |
 | Pontos de Chakra | Chakra × 3 + Controle de Chakra |
 | Nível máximo | Chakra ÷ 2 (arredonde para cima) |
-| Defesa (Resistência Física) | (maior entre Destreza e Vigor + Esquiva) ÷ 2 (para cima) + armadura + poderes |
+| Defesa (Resistência Física) | ((maior entre Destreza e Vigor) + Esquiva) ÷ 2 (para cima) + armadura + poderes |
 | Vontade (Resistência Mental) | (Raciocínio + Presença) ÷ 2 (para cima) + poderes |
 | Iniciativa (Ordem fixa) | Percepção + Prontidão |
 | Ações por turno | 3, mais 1 Reação |
@@ -398,7 +398,10 @@ Todas começam com 0. Divida em **primário (13)**, **secundário (9)** e **terc
 ## Passo 5: Clã ou Sem Clã
 
 - **Com clã:** escolha um clã do capítulo 4 (ou do [Manual Avançado](./manual-avancado.md), com aprovação do Narrador). Você precisa cumprir os **requisitos**. Você ganha a **Disciplina do clã no nível 1**, grátis, e a **Fraqueza** do clã. Os **Jutsus de Clã** são comprados como jutsus normais.
-- **Sem clã:** você ganha **Superação**: uma vez por cena, **role de novo** uma rolagem que falhou. Nada mais. Sua força vem do esforço, não do sangue.
+- **Sem clã:** você não tem poder de sangue nem Fraqueza de clã. Em troca, ganha três vantagens:
+  1. **Disciplina inicial grátis:** escolha **1 Disciplina geral** (capítulo 5, ou avançada com aprovação do Narrador) no **nível 1**, grátis (cumprindo os requisitos).
+  2. **Superação:** uma vez por cena, **role de novo** uma rolagem que falhou.
+  3. **Esforço Próprio:** subir **Habilidades** e aprender **jutsus gerais** custa **−1 Ponto de Experiência** (mínimo 1). Sua força vem do treino.
 
 ## Passo 6: Afinidade
 
@@ -495,8 +498,8 @@ Toda Disciplina de clã segue a **régua de poder** do capítulo 5 e é feita de
 
 O olho. Ele vê, lê e copia. Ele não ataca: os jutsus abaixo atacam.
 
-- **1 — Olho Desperto** (1 Ponto de Chakra por cena): ativar é ação livre. Enquanto ativo: **+Nível da Disciplina dados** em Percepção, **+1 na Defesa** e **+1 na Vontade** contra Genjutsu.
-- **2 — Olho que Lê** (passivo): você vê os selos antes de o jutsu sair. **Defesa +1** adicional com o olho ativo. Você pode aprender um jutsu que **viu** sem mestre nem pergaminho, pagando os Pontos de Experiência normais.
+- **1 — Olho Desperto** (1 Ponto de Chakra por cena): ativar é ação livre. Enquanto ativo: **+Nível da Disciplina dados** em Percepção e **+1 na Vontade** contra Genjutsu.
+- **2 — Olho que Lê** (passivo): você vê os selos antes de o jutsu sair. **Defesa +1** com o olho ativo. Você pode aprender um jutsu que **viu** sem mestre nem pergaminho, pagando os Pontos de Experiência normais.
 - **3 — Olho que Copia** (passivo): uma vez por cena, use um jutsu que viu nesta cena, de nível até **Nível da Disciplina − 1**, pagando o custo em Pontos de Chakra. Seus Genjutsus **não precisam de selos**: só do olhar.
 - **4 — Mangekyō Sharingan** (passivo): exige um **trauma** na história. Libera os **Jutsus de Mangekyō** (veja o **Desgaste Ocular** abaixo).
 - **5 — Mangekyō Eterno (Fūmetsu)** (passivo): exige os olhos de um parente de sangue. Cura todo o **Desgaste Ocular** e você não rola mais para ele.
@@ -562,13 +565,13 @@ Cada vez que usar um poder do Mangekyō, role **Vigor + Vontade** (Difícil, −
 - Descrição: três dias de tortura dentro de um segundo.
 - Efeito: em Distância Curta ou Média, cada sucesso tira **1 Ponto de Vida** direto do alvo e ele fica **Paralisado** por 2 turnos. Desgaste Ocular.
 
-**Susanoo** — Nível 5 · Custo 10 Pontos de Chakra (+2 Pontos de Chakra por turno)
+**Susanoo** — Nível 5 · Custo 10 Pontos de Chakra (+4 Pontos de Chakra por turno)
 
 - Requisitos: Mangekyō (Sharingan 4), Ninjutsu 5, Amaterasu e Tsukuyomi.
 - Ações: 3 ações.
 - Parada: Destreza + Ninjutsu + 8 − Defesa do alvo para atacar.
 - Descrição: um guerreiro de chakra ao redor do corpo. Escudo e espada ao mesmo tempo.
-- Efeito: dura enquanto você pagar 2 Pontos de Chakra por turno. **+3 Defesa** e um ataque por turno com **+8 dados** em Distância Curta. Desgaste Ocular todo turno.
+- Efeito: uma vez por cena, dura enquanto você pagar 4 Pontos de Chakra por turno. **+3 Defesa** e um ataque por turno com **+8 dados** em Distância Curta. Desgaste Ocular todo turno.
 
 **Izanagi** — Nível 5 · Custo 10 Pontos de Chakra
 
@@ -577,6 +580,24 @@ Cada vez que usar um poder do Mangekyō, role **Vigor + Vontade** (Difícil, −
 - Parada: nenhuma. Use como **Reação**.
 - Descrição: por um instante, você decide o que é real. O golpe nunca aconteceu.
 - Efeito: anula **um golpe**, mesmo mortal. O olho usado **cega para sempre**: −1 Percepção permanente e você perde um nível de Sharingan. Uma vez por olho.
+
+**Izanami** — Nível 5 · Custo 10 Pontos de Chakra
+
+- Requisitos: Mangekyō (Sharingan 4), Genjutsu 4.
+- Ações: 3 ações.
+- Parada: Manipulação + Genjutsu + 5 − Vontade do alvo (não exige contato visual, mas exige tocar ou golpear o alvo em 2 turnos distintos para gravar o laço).
+- Descrição: o destino decidido sem olhar nos olhos. A mente do alvo fica presa num instante que se repete para sempre.
+- Efeito: com 1+ sucesso em Toque ou Distância Curta, o alvo fica **Paralisado** pela cena, preso num ciclo mental. Liberar (Kai) e dano não quebram a ilusão; o alvo só sai se aceitar a própria derrota e desistir da luta (ou fora de combate, a critério do Narrador). O olho usado **cega para sempre**: −1 Percepção permanente e você perde um nível de Sharingan. Uma vez por olho.
+
+**Kamui** — Nível 5 · Custo 10 Pontos de Chakra
+
+- Requisitos: Mangekyō (Sharingan 4), Ninjutsu 5.
+- Ações: 3 ações (modo Vórtice) ou Reação (modo Intangível).
+- Parada: Destreza + Ninjutsu + 8 − Defesa do alvo (modo Vórtice) ou nenhuma como Reação (modo Intangível).
+- Descrição: um vórtice de espaço-tempo que suga o alvo ou envia o próprio corpo para outra dimensão.
+- Efeito: escolha um modo ao aprender (ou tenha os dois com ambos os olhos):
+  - **Vórtice (olho à distância):** ataque onde o olho vê até Distância Longa com **+8 dados**. Desgaste Ocular.
+  - **Intangível (olho de curto alcance):** após pagar a ativação na cena, use sua **Reação** (2 Pontos de Chakra) para anular **um ataque** físico ou elemental por completo. Você fica sólido no instante em que ataca (não pode atacar e ficar intangível no mesmo turno). Desgaste Ocular ao ativar na cena.
 
 ## Hyūga
 
@@ -638,13 +659,13 @@ Técnicas de Punho Gentil são Taijutsu: custam Pontos de Chakra igual ao nível
 - Descrição: sessenta e quatro toques nos pontos de chakra, em segundos.
 - Efeito: **+4 dados** em Toque. O alvo perde **Pontos de Chakra igual ao dobro dos sucessos** (além dos Pontos de Vida).
 
-**Cento e Vinte e Oito Palmas (Hakke Hyakunijūhachi Shō)** — Nível 4 · Custo 4 Pontos de Chakra
+**Punho de Leões Gêmeos (Jūho Sōshiken)** — Nível 4 · Custo 4 Pontos de Chakra
 
-- Requisitos: Byakugan 3, Taijutsu 4, Sessenta e Quatro Palmas.
+- Requisitos: Byakugan 3, Taijutsu 4, Controle de Chakra 3.
 - Ações: 2 ações.
 - Parada: Destreza + Taijutsu + 6 − Defesa do alvo.
-- Descrição: o dobro de toques. Todos os pontos fechados.
-- Efeito: **+6 dados** em Toque. Para cada Ponto de Vida de dano, o alvo **não usa jutsus por 1 turno** (máximo 3 turnos).
+- Descrição: duas cabeças de leão feitas de chakra cobrem seus punhos e devoram a rede de chakra do alvo.
+- Efeito: **+6 dados** em Toque. O alvo perde **Pontos de Chakra igual ao dobro dos sucessos** e, se sofrer 2+ Pontos de Vida de dano, sofre **−2 dados em todos os jutsus** por 1 turno por sucesso (máximo 3 turnos).
 
 ## Nara
 
@@ -712,8 +733,8 @@ O segredo Nara: a própria sombra obedece. A Disciplina diz **até onde** e **qu
 
 O corpo Akimichi transforma caloria em chakra e chakra em tamanho.
 
-- **1 — Calorias em Chakra** (passivo): **+Nível da Disciplina** nos Pontos de Chakra máximos. Uma vez por cena, perca 1 Ponto de Vida para recuperar 3 Pontos de Chakra.
-- **2 — Corpo Expansível** (passivo): libera os **Jutsus de Expansão**. Expandido, seus braços alcançam **Distância Curta**.
+- **1 — Calorias em Chakra** (passivo): **+Nível da Disciplina** nos Pontos de Chakra máximos. Uma vez por cena, perca 1 Ponto de Vida para recuperar 3 Pontos de Chakra. Libera os **Jutsus de Expansão**.
+- **2 — Corpo Expansível** (passivo): expandido, seus braços alcançam **Distância Curta** e você ganha **+1 Ponto de Vida temporário** extra.
 - **3 — Pele Grossa** (passivo): **+1 Defesa**; +2 no nível 5.
 - **4 — Força de Gigante** (passivo): quando expandido, some **+Nível da Disciplina ÷ 2** (arredondado para cima) dados a socos e para escapar de prisões.
 - **5 — Asas de Borboleta** (passivo): libera a **Bomba Borboleta**. As Três Pílulas custam 1 Ponto de Vida a menos.
@@ -724,7 +745,7 @@ O corpo Akimichi transforma caloria em chakra e chakra em tamanho.
 
 **Expansão (Baika no Jutsu)** — Nível 2 · Custo 4 Pontos de Chakra
 
-- Requisitos: Akimichi 2, Ninjutsu 1.
+- Requisitos: Akimichi 1, Ninjutsu 1.
 - Ações: 1 ação.
 - Parada: nenhuma.
 - Descrição: você dobra de tamanho em um instante.
@@ -732,7 +753,7 @@ O corpo Akimichi transforma caloria em chakra e chakra em tamanho.
 
 **Tanque de Carne (Nikudan Sensha)** — Nível 2 · Custo 4 Pontos de Chakra
 
-- Requisitos: Akimichi 2, Taijutsu 2, Expansão ativa.
+- Requisitos: Akimichi 1, Taijutsu 2, Expansão ativa.
 - Ações: 1 ação.
 - Parada: Destreza + Taijutsu + 3 − Defesa de cada alvo.
 - Descrição: você vira uma bola e rola sobre tudo.
@@ -740,7 +761,7 @@ O corpo Akimichi transforma caloria em chakra e chakra em tamanho.
 
 **Muralha Humana (Nikudan Kabe)** — Nível 2 · Custo 4 Pontos de Chakra
 
-- Requisitos: Akimichi 2.
+- Requisitos: Akimichi 1.
 - Ações: Reação.
 - Parada: nenhuma. Use como **Reação**.
 - Descrição: você cresce e entra na frente do golpe.
@@ -786,23 +807,31 @@ O corpo Akimichi transforma caloria em chakra e chakra em tamanho.
 
 Uma mente que toca outras mentes. A Disciplina é a sensibilidade; os jutsus são o que você faz com ela.
 
-- **1 — Ler Intenções** (passivo): **+Nível da Disciplina dados** em Empatia e para notar mentiras e emboscadas.
-- **2 — Transmissão** (passivo): fala pela mente com até **Nível da Disciplina aliados** em Distância Extrema, sem custo. Libera os **Jutsus de Mente**.
+- **1 — Ler Intenções** (passivo): **+Nível da Disciplina dados** em Empatia e para notar mentiras e emboscadas. Libera os **Jutsus de Mente**.
+- **2 — Transmissão** (passivo): fala pela mente com até **Nível da Disciplina aliados** em Distância Extrema, sem custo.
 - **3 — Âncora** (passivo): seu corpo vazio não cai: fica de pé com Defesa normal. Suas trocas de mente duram **+Nível da Disciplina turnos**.
 - **4 — Sem Olhar** (passivo): seus jutsus de mente não exigem contato visual, apenas estar em até **Distância Curta** e saber onde o alvo está.
 - **5 — Mente Coletiva** (passivo): aliados ligados pela Transmissão usam a **maior Iniciativa** e a **maior Percepção** do grupo.
 
-**Fraqueza — Mente Aberta:** quem toca mentes deixa a sua aberta. Você tem **−1 de Vontade** contra Genjutsu e controle mental. Enquanto sua mente estiver fora do corpo, o corpo fica **Caído e indefeso** (sem Reação). A Âncora (nível 3) corrige o problema da queda.
+**Fraqueza — Corpo Vulnerável:** projetar a mente deixa o corpo exposto. Ao usar um jutsu de mente em combate, sua Defesa física cai **−1** até o próximo turno. Enquanto sua mente estiver fora do corpo, o corpo fica **Caído e indefeso** (sem Reação). A Âncora (nível 3) corrige o problema da queda.
 
 ### Jutsus de Clã
 
-**Troca de Mentes (Shintenshin no Jutsu)** — Nível 3 · Custo 6 Pontos de Chakra
+**Troca de Mentes (Shintenshin no Jutsu)** — Nível 2 · Custo 4 Pontos de Chakra
 
-- Requisitos: Yamanaka 2, Genjutsu 2.
-- Ações: 2 ações.
+- Requisitos: Yamanaka 1, Genjutsu 2.
+- Ações: 1 ação.
 - Parada: Manipulação + Genjutsu + 2 − Vontade do alvo.
 - Descrição: sua mente sai do corpo e entra no alvo. O corpo que ficou cai.
 - Efeito: você controla o alvo em Distância Curta ou Média por 1 turno por sucesso. Dano que o alvo sofre, você sofre pela metade. Se falhar, sua mente volta só no próximo turno: seu corpo tem Defesa 0 até lá.
+
+**Cura Mental (Shinten Kaifuku)** — Nível 2 · Custo 4 Pontos de Chakra
+
+- Requisitos: Yamanaka 1, Empatia 2.
+- Ações: 1 ação.
+- Parada: Manipulação + Empatia (toque).
+- Descrição: você entra na mente do aliado e expulsa o que não é dele.
+- Efeito: com 1+ sucesso, remove Genjutsu, medo ou controle mental de um aliado (sem sofrer penalidade pelos sucessos da ilusão).
 
 **Confusão Mental (Shinranshin no Jutsu)** — Nível 3 · Custo 6 Pontos de Chakra
 
@@ -812,13 +841,13 @@ Uma mente que toca outras mentes. A Disciplina é a sensibilidade; os jutsus sã
 - Descrição: você não toma o corpo: só desvia a mão.
 - Efeito: com 1+ sucesso em Distância Curta, o alvo **ataca o aliado mais próximo** no próximo turno dele.
 
-**Cura Mental (Shinten Kaifuku)** — Nível 3 · Custo 6 Pontos de Chakra
+**Troca na Boneca Amaldiçoada (Shinten Kugutsu Juin no Jutsu)** — Nível 3 · Custo 6 Pontos de Chakra
 
-- Requisitos: Yamanaka 1, Empatia 2.
-- Ações: 2 ações.
-- Parada: Manipulação + Empatia (toque).
-- Descrição: você entra na mente do aliado e expulsa o que não é dele.
-- Efeito: com 1+ sucesso, remove Genjutsu, medo ou controle mental de um aliado.
+- Requisitos: Yamanaka 2, Genjutsu 3, uma boneca ou marionete preparada.
+- Ações: 2 ações (preparo).
+- Parada: Manipulação + Genjutsu + 3 − Vontade do alvo quando a armadilha dispara.
+- Descrição: técnica de Fū Yamanaka. Você transfere sua mente para uma boneca; quem a golpeia fica preso dentro dela.
+- Efeito: o primeiro inimigo que atingir a boneca sofre a parada: com 1+ sucesso, a mente dele fica trancada na boneca (**Paralisado** por 1 turno por sucesso) enquanto você assume o corpo dele.
 
 **Leitura de Memórias (Kioku Yomitori)** — Nível 4 · Custo 8 Pontos de Chakra
 
@@ -934,9 +963,9 @@ Seu corpo é a colmeia. Os insetos vivem do seu chakra e morrem por você.
 
 - Requisitos: Aburame 1, Ninjutsu 2.
 - Ações: 1 ação.
-- Parada: Raciocínio + Ninjutsu.
+- Parada: Raciocínio + Ninjutsu + 2 − Defesa de cada alvo.
 - Descrição: milhares de insetos saem das suas mangas.
-- Efeito: todos na mesma zona de Toque perdem **2 Pontos de Chakra** por turno, por 1 turno por sucesso. Aliados avisados não são tocados.
+- Efeito: área na zona de Toque. Quem sofrer 1+ sucesso perde **2 Pontos de Chakra** por turno, por 1 turno por sucesso, enquanto ficar na área. Aliados avisados não são tocados.
 
 **Escudo de Insetos (Mushi Tate)** — Nível 3 · Custo 6 Pontos de Chakra
 
@@ -972,7 +1001,11 @@ Seu corpo é a colmeia. Os insetos vivem do seu chakra e morrem por você.
 
 ## Sem Clã
 
-Você tem **Superação**: uma vez por cena, **role de novo** uma rolagem que falhou. É só isso. A história de quem não tem sangue especial é a história de quem treina mais que todos.
+Você não tem poder de sangue nem Fraqueza de clã. Em troca, ganha três vantagens que crescem com você a campanha inteira:
+
+- **Disciplina inicial grátis:** na criação, escolha **1 Disciplina geral** do capítulo 5 (ou avançada com aprovação do Narrador) no **nível 1**, grátis (cumprindo os requisitos).
+- **Superação:** uma vez por cena, **role de novo** uma rolagem que falhou.
+- **Esforço Próprio:** subir **Habilidades** e aprender **jutsus gerais** custa **−1 Ponto de Experiência** (mínimo 1). A história de quem não tem sangue especial (como Rock Lee, Might Guy, Sakura, Minato ou Jiraiya) é a de quem treina mais que todos.
 
 ---
 
@@ -1222,8 +1255,8 @@ Este capítulo explica **como usar** jutsus e traz as listas canônicas gerais d
 
 ### Regras rápidas
 
-- **Impulso de Chakra** (capítulo 2): gaste 1 Ponto de Chakra por +1 dado na parada (máximo Controle de Chakra).
-- **Genjutsu:** a vítima que percebe a ilusão pode usar **Liberar** (jutsu básico: 1 ação, 1 Ponto de Chakra). Um aliado pode quebrar a ilusão com um toque de chakra (2 Pontos de Chakra, sem rolagem) ou causando 1 Ponto de Vida de dano.
+- **Impulso de Chakra** (capítulo 2): gaste 1 Ponto de Chakra por +1 dado na parada (máximo metade do Controle de Chakra, até +3).
+- **Genjutsu:** a vítima que percebe a ilusão pode usar **Liberar** (jutsu básico: 1 ação, 1 Ponto de Chakra). Um aliado pode tocar a vítima e usar **Liberar** por ela (com **+2 dados** por estar fora da ilusão) ou causar 1 Ponto de Vida de dano para acordá-la.
 - **Área:** jutsus de área acertam todos na zona ou raio especificado. Subtraia a Defesa de cada alvo separadamente. O bônus de área já vem reduzido em −1 na lista.
 - **Manter um jutsu:** jutsus com duração "concentração" custam 1 Ponto de Chakra por turno extra e tomam sua ação.
 - **Elemento contra elemento:** veja a roda no capítulo 7. Vantagem = +2 dados; desvantagem = −2 dados.
@@ -1236,7 +1269,7 @@ Todo ninja formado na Academia sabe estes quatro. Custo: **1 Ponto de Chakra** c
 
 - Requisitos: Ninjutsu 1.
 - Ações: 1 ação.
-- Parada: Manipulação + Ninjutsu. Quem desconfia rola Percepção + Prontidão contra os seus sucessos.
+- Parada: Manipulação + Disfarce. Quem desconfia rola Percepção + Prontidão contra os seus sucessos.
 - Descrição: o ninja molda chakra sobre a pele e roupas para imitar perfeitamente outro ser ou objeto.
 - Efeito: você fica igual a outra pessoa ou objeto do seu tamanho por 1 cena. Um golpe desfaz.
 
@@ -1304,9 +1337,9 @@ Todo ninja formado na Academia sabe estes quatro. Custo: **1 Ponto de Chakra** c
 
 - Requisitos: Ninjutsu 1, Fogo.
 - Ações: 1 ação.
-- Parada: Destreza + Ninjutsu + 2 − Defesa de cada alvo.
+- Parada: Destreza + Ninjutsu + 1 − Defesa de cada alvo.
 - Descrição: a bola de fogo clássica dos Uchiha, mas qualquer ninja de Fogo aprende.
-- Efeito: **+2 dados** em **área** em Distância Curta. Acende coisas secas e aplica Queimando.
+- Efeito: **+1 dado** em **área** em Distância Curta. Acende coisas secas e aplica Queimando.
 
 **Corrida de Chamas (Katon: Hibashiri)**
 
@@ -1615,6 +1648,22 @@ Todo ninja formado na Academia sabe estes quatro. Custo: **1 Ponto de Chakra** c
 - Parada: Raciocínio + Ninjutsu.
 - Descrição: invocação de animal de combate através de círculo de sangue no chão.
 - Efeito: por 1 cena, animal aliado com **Defesa 5**, **Pontos de Vida 12** e ataque de **7 dados** agindo na sua Iniciativa.
+
+**Clone Explosivo (Bunshin Daibakuha)**
+
+- Requisitos: Ninjutsu 3, Clone das Sombras.
+- Ações: 2 ações.
+- Parada: Destreza + Ninjutsu + 3 − Defesa de cada alvo ao explodir.
+- Descrição: um clone que parece comum — até explodir no rosto de quem o ataca.
+- Efeito: cria 1 clone real (1 Ponto de Vida). Quando é atingido ou quando você quiser (ação livre), ele explode com **+3 dados** em **área** na zona de Toque.
+
+**Lança de Terra (Doton: Domu)**
+
+- Requisitos: Ninjutsu 3, Terra. Técnica de defesa de Kakuzu.
+- Ações: 2 ações (ou Reação contra 1 ataque).
+- Parada: nenhuma.
+- Descrição: sua pele escurece e fica dura como diamante.
+- Efeito: por 1 cena (ou como Reação contra 1 ataque), **Defesa +3** e seus socos ganham **+2 dados**. Ataques de **Relâmpago** ignoram esse bônus de Defesa e encerram o jutsu.
 
 ### Nível 4 — custo 8 Pontos de Chakra
 

@@ -29,8 +29,8 @@ Para **jogadores iniciantes** e criação rápida de personagem. Traz as regras 
 Para **personagens veteranos, poderes raros e o Narrador**:
 
 1. **Clãs Avançados** — *Senju, Uzumaki, Hatake, Sarutobi, Kaguya, Yuki, Hōzuki* e Clãs Raros.
-2. **Disciplinas Avançadas** — *Portões Internos (Hachimon), Besta com Cauda (Jinchūriki), Senjutsu, Invocação (Kuchiyose), Mestre de Marionetes (Kugutsu)* e *Mestre de Venenos*.
-3. **Combinação de Afinidades (Kekkei Genkai Raros)** — Regras de combinação elemental e *Liberação de Madeira (Mokuton), Liberação Magnética (Jiton)* e *Liberação Explosiva (Bakuton)*.
+2. **Disciplinas Avançadas** — *Portões Internos (Hachimon), Besta com Cauda (Jinchūriki), Senjutsu, Invocação (Kuchiyose), Mestre de Marionetes (Kugutsu), Mestre de Venenos, Rinnegan*, **Transplante de Dōjutsu** e **Kinjutsus da Akatsuki**.
+3. **Combinação de Afinidades (Kekkei Genkai e Kekkei Tōta)** — *Células de Hashirama (Mokuton), Magnetismo (Jiton), Explosão (Bakuton), Lava (Yōton)* e *Poeira (Jinton)*.
 4. **Criando suas Técnicas** — Sistema de Pontos de Efeito para criar novos jutsus e disciplinas.
 5. **Artefatos** — Itens lendários de Qualidade 5, incluindo *As Sete Espadas da Névoa* e os Tesouros do Sábio.
 6. **Guia do Narrador** — Fichas rápidas de PN, distribuição de PE, dificuldades e ritmo de sessão.

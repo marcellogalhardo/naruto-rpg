@@ -14,7 +14,7 @@ Este projeto adapta o universo de Naruto para um jogo de mesa tático, narrativo
 - **Equilíbrio Acima de Tudo:** Todo personagem deve ser útil e divertido na mesa. O sistema evita mecânicas quebradas — nenhum clã é melhor que todos os outros, e evitamos a escalada de poder exagerada do final do *Shippūden*. Ser fiel à obra não pode destruir a graça do jogo.
 - **Auto-suficiente (*Self-sufficient*):** Você não precisa de outros livros da White Wolf para jogar. Este manual traz todas as regras, atributos, habilidades, clãs, disciplinas, técnicas e guia do narrador.
 - **Linguagem Simples e Direta:** Escrito em **Português do Brasil**, seguindo os princípios do *Simplified Technical English* (STE). Usamos frases curtas, palavras diretas e regras fáceis de consultar durante a sessão.
-- **Markdown para Web e PDF:** O livro é mantido em Markdown no arquivo [`index.md`](./index.md) para publicação direta no GitHub Pages e fácil conversão para PDF.
+- **Markdown para Web e PDF:** O livro é mantido em Markdown nos arquivos [`manual-basico.md`](./manual-basico.md) e [`manual-avancado.md`](./manual-avancado.md) (com índice em [`index.md`](./index.md)) para publicação direta no GitHub Pages e fácil conversão para PDF.
 
 ---
 
@@ -24,7 +24,7 @@ Quer ajudar a melhorar o sistema, corrigir um texto ou sugerir ajustes de balanc
 
 1. **Abra uma Issue primeiro:** Não envie mudanças de regras sem conversa prévia. Abra uma *Issue* descrevendo o problema, a sugestão de balanceamento ou a modernização de regra que você quer propor.
 2. **Discuta e aguarde aprovação:** Modernizações no sistema e ajustes de poder são bem-vindos, mas **precisam de aprovação** antes de entrar no manual.
-3. **Envie um Pull Request:** Após a ideia ser aprovada na *Issue*, faça um *Pull Request* alterando o [`index.md`](./index.md).
+3. **Envie um Pull Request:** Após a ideia ser aprovada na *Issue*, faça um *Pull Request* alterando o [`manual-basico.md`](./manual-basico.md) ou o [`manual-avancado.md`](./manual-avancado.md).
    - Mantenha o texto curto, claro e direto (estilo *Simplified Technical English* em português).
    - Respeite os limites de poder e custo de Chakra/PE definidos no manual.
 

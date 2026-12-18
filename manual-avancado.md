@@ -10,7 +10,7 @@
 ## Sumário
 1. [Capítulo 1: Clãs Avançados](#capítulo-1-clãs-avançados)
 2. [Capítulo 2: Disciplinas Avançadas](#capítulo-2-disciplinas-avançadas)
-3. [Capítulo 3: Combinação de Afinidades (Kekkei Genkai Raros)](#capítulo-3-combinação-de-afinidades-kekkei-genkai-raros)
+3. [Capítulo 3: Combinação de Afinidades (Kekkei Genkai e Kekkei Tōta)](#capítulo-3-combinação-de-afinidades-kekkei-genkai-e-kekkei-tōta)
 4. [Capítulo 4: Criando suas Técnicas](#capítulo-4-criando-suas-técnicas)
 5. [Capítulo 5: Artefatos](#capítulo-5-artefatos)
 6. [Capítulo 6: Guia do Narrador](#capítulo-6-guia-do-narrador)
@@ -40,6 +40,8 @@ Um corpo que transborda chakra e vitalidade física. A Liberação de Madeira é
 **Fraqueza — Sangue Cobiçado:** Facções e renegados perseguem as suas células genéticas. Você inicia o jogo com 1 ponto obrigatório no antecedente Fama, e os inimigos da vila frequentemente reconhecem o seu sobrenome.
 
 ### Jutsus de Clã
+No mangá, a Liberação de Madeira é rara mesmo entre os Senju: antes do nível 4, um Senju utiliza sua reserva extra de Pontos de Chakra em técnicas comuns de Água e Terra.
+
 **Prisão de Raízes (Mokuton: Jubaku Eisō)** — Nível 2 · Custo 4 Pontos de Chakra
 - Requisitos: Vitalidade Senju 4, Ninjutsu 2.
 - Ações: 1 ação.
@@ -78,13 +80,20 @@ Longevidade impressionante, uma reserva imensa de vitalidade e aptidão inata pa
 
 - **1 — Longevidade** (passivo): Soma uma quantidade de **Pontos de Vida** máximos igual ao Nível da Disciplina.
 - **2 — Selos sem Papel** (passivo): Você inscreve fórmulas de Fuinjutsu no ar ou em superfícies sem utilizar tinta ou papel, recebendo uma quantidade de dados adicionais igual ao Nível da Disciplina nestas rolagens.
-- **3 — Chakra Denso** (passivo): Técnicas de selamento de nível até o seu Nível da Disciplora menos 1 consomem 1 ação a menos para serem preparadas. A sua reserva máxima de Pontos de Chakra recebe um acréscimo igual ao Nível da Disciplina.
+- **3 — Chakra Denso** (passivo): Técnicas de selamento de nível até o seu Nível da Disciplina menos 1 consomem 1 ação a menos para serem preparadas. A sua reserva máxima de Pontos de Chakra recebe um acréscimo igual ao Nível da Disciplina.
 - **4 — Correntes Inatas** (passivo): Desbloqueia as técnicas Correntes de Selamento e Barreira de Correntes. As suas correntes de chakra manifestam Defesa 5.
 - **5 — Mordida de Cura** (passivo): Qualquer aliado que morder a sua pele e sugar o seu chakra recupera uma quantidade de Pontos de Vida igual ao Nível da Disciplina. Você perde 1 Ponto de Vida a cada mordida concedida e o seu corpo sofre o desgaste equivalente ao envelhecimento natural de um ano.
 
 **Fraqueza — Chakra Pesado:** A densidade excepcional do seu fluxo de energia dificulta manipulações sutis de ilusão: você sofre uma penalidade de 1 dado em testes envolvendo a habilidade Genjutsu e na técnica Transformação.
 
 ### Jutsus de Clã
+**Selo de Contenção Uzumaki (Uzumaki Fūin)** — Nível 2 · Custo 4 Pontos de Chakra
+- Requisitos: Sangue Uzumaki 1, Fuinjutsu 2.
+- Ações: 1 ação.
+- Parada de dados: Inteligência + Fuinjutsu + 2 − Defesa do alvo.
+- Descrição: Uma fórmula rápida da tradição de Uzushio que restringe o fluxo interno de chakra e os passos do oponente.
+- Efeito: Em alcance de Toque, com 1 ou mais sucessos, o alvo recebe a condição **Lento** e paga 1 Ponto de Chakra adicional em todo jutsu por 1 turno por sucesso.
+
 **Correntes de Selamento (Kongō Fūsa)** — Nível 4 · Custo 8 Pontos de Chakra
 - Requisitos: Sangue Uzumaki 4, Fuinjutsu 4.
 - Ações: 2 ações.
@@ -158,7 +167,7 @@ A erudição refinada da linhagem do lendário Professor, marcada pela compreens
 - **4 — Pacto dos Primatas** (passivo): Libera a capacidade de conjurar macacos de combate de nível até o seu Nível da Disciplina menos 2, conforme as regras da Disciplina Invocação, sem a necessidade de possuí-la.
 - **5 — Professor das Artes** (passivo): O ninja domina as **cinco naturezas básicas de chakra** (Fogo, Vento, Relâmpago, Terra e Água). Aprender novas técnicas elementais custa 1 Ponto de Experiência a menos por nível da técnica.
 
-**Fraqueza — Desgaste Vital:** Manipular duas naturezas opostas em sequência extrema cobra um pedágio severo da compleição física. Utilizar a técnica Mão Dupla consome 1 Ponto de Vida carnal além do gasto normal de energia.
+**Fraqueza — Desgaste Vital:** Manipular naturezas distintas em sequência cobra um pedágio da compleição física. Sempre que usar jutsus de dois ou mais elementos diferentes na mesma cena, você perde 1 Ponto de Vida (no máximo 1 vez por cena).
 
 ### Jutsus de Clã
 **Lâmina Voadora de Vento (Hien)** — Nível 2 · Custo 4 Pontos de Chakra
@@ -347,19 +356,19 @@ A transformação genética que converte a matéria celular em estado líquido p
 - Descrição: Os braços aumentam de volume drenando água externa para golpear com força de aríete.
 - Efeito: Durante a cena, seus ataques desarmados alcançam a Distância Curta com 4 dados de bônus e podem aprisionar o alvo na condição **Imobilizado** caso causem 2 ou mais Pontos de Vida de dano.
 
-**Grande Tubarão de Água (Suiton: Daikōdan no Jutsu)** — Nível 4 · Custo 8 Pontos de Chakra
+**Onda Liquefeita (Suika: Ōnami)** — Nível 4 · Custo 8 Pontos de Chakra
 - Requisitos: Corpo Líquido 2, Ninjutsu 4, presença de fonte de água.
 - Ações: 2 ações.
-- Parada de dados: Destreza + Ninjutsu + 6 − Defesa de cada alvo.
-- Descrição: Um tubarão colossal de água engole a investida do adversário, ampliando a sua massa ao tragar jutsus em seu trajeto.
-- Efeito: Ataque em área na Distância Curta com 6 dados de bônus. Alaga a zona de impacto até o término do combate, impondo a condição **Lento** a oponentes que não caminhem sobre a água.
+- Parada de dados: Destreza + Ninjutsu + 5 − Defesa de cada alvo.
+- Descrição: O ninja funde o próprio corpo à água do ambiente e avança como uma onda massiva sobre os oponentes.
+- Efeito: Ataque em área na Distância Curta com 5 dados de bônus. Alaga a zona de impacto até o término do combate, impondo a condição **Lento** a oponentes que não caminhem sobre a água.
 
 **Grande Forma de Água (Ōmizu Hōzuki)** — Nível 5 · Custo 10 Pontos de Chakra
 - Requisitos: Corpo Líquido 5, Ninjutsu 5, abundância de água no ambiente.
 - Ações: 3 ações.
 - Parada de dados: Raciocínio + Ninjutsu + 8 − Defesa do alvo.
 - Descrição: O ninja se dissolve inteiramente para assumir a forma de uma criatura monstruosa de água com a envergadura de um prédio.
-- Efeito: Durante uma cena, os seus Pontos de Vida são duplicados e o personagem se torna imune a ataques físicos mundanos desprovidos de chakra, com seus golpes corporais recebendo 8 dados adicionais. Alvos envolvidos pelo monstro (obtendo 1 ou mais sucessos) recebem a condição **Imobilizado** e sofrem afogamento de 2 Pontos de Vida por turno. Técnicas de Relâmpago desferidas contra esta forma recebem 4 dados de ataque extras.
+- Efeito: Durante uma cena, você recebe **6 Pontos de Vida temporários**, **Defesa +2** e seus golpes corporais recebem 8 dados adicionais. Alvos envolvidos pelo monstro (obtendo 1 ou mais sucessos) recebem a condição **Imobilizado** e sofrem afogamento de 2 Pontos de Vida por turno. Técnicas de Relâmpago desferidas contra esta forma recebem 4 dados de ataque extras.
 
 ---
 
@@ -665,27 +674,110 @@ A maestria científica na destilação, inoculação e neutralização de toxina
 
 ---
 
-# Capítulo 3: Combinação de Afinidades (Kekkei Genkai Raros)
+## Rinnegan (Disciplina Mítica — só Narrador)
+**Requisitos:** Chakra 9, permissão do Narrador e **Sharingan 5 + Células de Hashirama** (ou olhos transplantados na história, como Nagato).
 
-Possuir duas afinidades elementais não permite misturá-las automaticamente: isso demanda a **Disciplina** específica que harmoniza as naturezas simultâneas em um elemento inédito (**Kekkei Genkai**).
+No mangá, o Rinnegan é o mais raro dos Dōjutsu. Na mesa, ele respeita rigorosamente os limites do sistema (bônus máximo de +8 dados, sem perfuração de Defesa e sem pilhas temporárias) para ser lendário sem quebrar o jogo.
 
-Estes poderes exigem a posse das **duas afinidades elementais**, **Chakra em valor 5** e a **aprovação expressa do Narrador** (ou o antecedente Herança em 4 pontos). Tratam-se de Disciplinas completas: novos níveis custam o novo nível multiplicado por 4 Pontos de Experiência, enquanto as técnicas ligadas a elas custam o nível do jutsu multiplicado por 3 Pontos de Experiência.
+### Disciplina (Níveis 1 a 5)
+- **1 — Olhos dos Seis Caminhos** (passivo): Enxerga o fluxo de chakra como o Sharingan e concede domínio das **cinco afinidades elementais**.
+- **2 — Visão Compartilhada** (passivo): Criaturas ou corpos ligados aos seus receptores negros compartilham a visão. Nenhum deles é surpreendido ou flanqueado enquanto outro enxergar o atacante.
+- **3 — Caminho Preta** (passivo): Use sua **Reação** e **2 Pontos de Chakra** contra um Ninjutsu de nível até o Nível da Disciplina menos 1: ganhe **+3 Defesa** contra ele e absorva metade do custo em Pontos de Chakra do jutsu.
+- **4 — Caminho Deva** (passivo): Desbloqueia **Banshō Ten'in** e **Shinra Tensei**.
+- **5 — Seis Caminhos** (passivo): Desbloqueia **Chibaku Tensei**. Você pode controlar até seis corpos com receptores negros (atuando como um Bando ou dividindo as suas ações).
+
+**Fraqueza — Recarga e Alvo Global:** Após conjurar qualquer técnica do Caminho Deva, você fica **1 turno inteiro** sem poder utilizar poderes do Rinnegan. Todas as grandes vilas e organizações caçam seus olhos.
+
+### Técnicas
+**Atração Celestial (Banshō Ten'in)** — Nível 3 · Custo 6 Pontos de Chakra
+- Requisitos: Rinnegan 4, Ninjutsu 3.
+- Ações: 2 ações.
+- Parada de dados: Raciocínio + Ninjutsu + 4 − Defesa do alvo.
+- Descrição: Uma onda gravitacional puxa o adversário direto para a sua mão.
+- Efeito: Em Distância Curta ou Média, com 1 ou mais sucessos, o alvo é puxado para a sua zona de Toque e perde a Reação deste turno.
+
+**Empurrão Celestial (Shinra Tensei)** — Nível 4 · Custo 8 Pontos de Chakra
+- Requisitos: Rinnegan 4, Ninjutsu 4.
+- Ações: 2 ações (ou Reação).
+- Parada de dados: Raciocínio + Ninjutsu + 5 − Defesa de cada alvo.
+- Descrição: Uma onda invisível de repulsão arremessa inimigos e projéteis para longe.
+- Efeito: Ataque em área na Distância Curta com **+5 dados**; quem sofrer dano é arremessado para a zona seguinte e fica **Caído**. Como **Reação**, anula projéteis ou soma **+3 Defesa** contra um jutsu de nível até 4. Recarga: 1 turno. *(Versão extrema — 1 vez por sessão: gaste 3 ações, 10 Pontos de Chakra e 2 Pontos de Vida para **+8 dados** em área até Distância Longa; recarga de 3 turnos.)*
+
+**Devastação Planetária (Chibaku Tensei)** — Nível 5 · Custo 10 Pontos de Chakra (+2 Pontos de Vida)
+- Requisitos: Rinnegan 5, Ninjutsu 5.
+- Ações: 3 ações.
+- Parada de dados: Raciocínio + Ninjutsu + 8 − Defesa de cada alvo.
+- Descrição: Uma esfera negra sobe ao céu e arranca terra, rochas e inimigos para formar uma lua de pedra.
+- Efeito: Ataque em área cobrindo a Distância Média com **+8 dados**. Quem sofrer dano fica **Imobilizado** dentro da rocha (escapar exige destruir o núcleo: 15 Pontos de Vida, Defesa 5). Limitado a uma utilização por sessão.
+
+---
+
+## Transplante de Dōjutsu
+No mangá, olhos como Sharingan, Byakugan e Rinnegan podem ser transplantados em ninjas fora do clã (como Kakashi, Ao, Danzō ou Nagato). O poder funciona, mas o corpo cobra um preço alto:
+
+- **Cirurgia:** Exige um médico com **Medicina 4** (ou 3 com estojo cirúrgico) rolando `Inteligência + Medicina` (**Difícil, −2 dados** para Sharingan ou Byakugan; **Muito Difícil, −4 dados** para Rinnegan). O receptor rola `Vigor + Controle de Chakra` na mesma dificuldade para o corpo aceitar o olho.
+- **Sempre ativo:** Um receptor fora do clã **não consegue desligar** o Dōjutsu. Ele precisa manter o olho tampado fora de combate; se deixar descoberto, perde **1 Ponto de Chakra por hora**.
+- **Custo elevado:** Ativar ou manter a Disciplina custa **+1 Ponto de Chakra**, e todo jutsu ligado ao Dōjutsu custa **+2 Pontos de Chakra** adicionais.
+- **Exaustão pesada:** Usar poderes de **Mangekyō** ou **Rinnegan** transplantado consome **1 Ponto de Vida** extra por uso e impõe a condição **Exausto** ao término da cena.
+- **Limites:** O olho transplantado ocupa espaço no limite de Disciplinas e evolui com Pontos de Experiência normais. Um único olho já concede a Disciplina, mas **Susanoo** exige ambos os olhos de Mangekyō.
+
+---
+
+## Kinjutsus e Artes Proibidas
+Técnicas únicas ou proibidas do mangá (como as artes da Akatsuki). Não são Disciplinas de cinco níveis: são **técnicas raras** adquiridas com aprovação do Narrador pelo custo padrão de Pontos de Experiência (nível × 3).
+
+**Dança do Papel (Shikigami no Mai)** — Nível 3 · Custo 6 Pontos de Chakra
+- Requisitos: Ninjutsu 3, Controle de Chakra 3. Arte de Konan.
+- Ações: 2 ações (ativação) / 1 ação (ataque) / Reação (defesa).
+- Parada de dados: Destreza + Ninjutsu + 4 − Defesa do alvo.
+- Descrição: O corpo inteiro se desfaz em milhares de folhas de papel afiadas controladas por chakra.
+- Efeito: Durante uma cena, você escapa automaticamente de agarrões e prisões físicas, pode usar sua **Reação** para ganhar **+3 Defesa** contra um ataque físico e dispara lâminas de papel em Distância Curta ou Média com **+4 dados**. Óleo ou água pesada cancelam a forma por 1 turno.
+
+**Ritual de Jashin (Jujutsu: Shiji Hyōketsu)** — Nível 4 · Custo 8 Pontos de Chakra
+- Requisitos: Fuinjutsu 3, Vigor 4, permissão do Narrador. Arte de Hidan.
+- Ações: 2 ações (exige ter causado 1+ Ponto de Vida no alvo para provar o sangue dele e desenhar o símbolo no chão).
+- Parada de dados: Nenhuma.
+- Descrição: A pele escurece com marcas brancas semelhantes a ossos. Dentro do símbolo de sangue, toda ferida que você sofre se espelha no oponente.
+- Efeito: Enquanto você permanecer dentro do símbolo desenhado na zona, todo dano em Pontos de Vida que você sofrer (mesmo autoinfligido) é sofrido **igual** pelo alvo, sem subtrair Defesa. Dano físico comum não mata você durante o ritual, mas cair a 0 Pontos de Vida, ser desmembrado ou ser arrastado para fora do símbolo encerra o efeito.
+
+**Fios Negros (Jiongu)** — Nível 4 · Custo 8 Pontos de Chakra
+- Requisitos: Fuinjutsu 3, Medicina 3, permissão do Narrador. Arte de Kakuzu.
+- Ações: 2 ações (ativação/costura) ou 1 ação (ataque).
+- Parada de dados: Destreza + Taijutsu + 5 − Defesa do alvo.
+- Descrição: Fios negros costuram sua carne, esticam seus membros e abrigam corações roubados.
+- Efeito: Seus ataques corporais alcançam até **Distância Curta** e você costura membros cortados (seus ou de aliados) com 2 ações. Fora de combate, você pode armazenar até **4 corações extras** de ninjas derrotados: cada coração concede **+1 afinidade elemental** da vítima e, ao cair a 0 Pontos de Vida, um coração é destruído para você retornar imediatamente com **4 Pontos de Vida**.
+
+**Reencarnação Impura (Kuchiyose: Edo Tensei)** — Nível 5 · Custo 10 Pontos de Chakra
+- Requisitos: Fuinjutsu 5, Medicina 4, DNA do morto, 1 sacrifício vivo, **só Narrador**. Arte criada por Tobirama e usada por Orochimaru e Kabuto.
+- Ações: Ritual fora de combate.
+- Parada de dados: Inteligência + Fuinjutsu (tarefa Muito Difícil, penalidade de 4 dados).
+- Descrição: Um caixão emerge do solo trazendo um ninja falecido como guerreiro imortal sob controle.
+- Efeito: Invoca um ninja morto com a ficha dele. Ele regenera **2 Pontos de Vida por turno**, não sofre Exaustão e só é detido por **selamento** (Fuinjutsu) ou cancelando a técnica no invocador. Em mesa, utilize como recurso de vilão ou marco de campanha (máximo de 1 invocado ativo sob controle em combate).
+
+---
+
+# Capítulo 3: Combinação de Afinidades (Kekkei Genkai e Kekkei Tōta)
+
+Possuir duas afinidades elementais não permite misturá-las automaticamente: isso demanda a **Disciplina** específica que harmoniza duas naturezas em um **Kekkei Genkai**, ou três naturezas em um **Kekkei Tōta**.
+
+Estes poderes exigem as **afinidades indicadas**, **Chakra 5** (ou **Chakra 7** para Kekkei Tōta) e a **aprovação expressa do Narrador** (ou o antecedente Herança em 4 pontos). Tratam-se de Disciplinas completas: novos níveis custam o novo nível multiplicado por 4 Pontos de Experiência, enquanto as técnicas ligadas a elas custam o nível do jutsu multiplicado por 3 Pontos de Experiência.
 
 | Junção Elemental | Natureza Rara Resultante | Origem |
 |---|---|---|
 | **Água + Vento** | Liberação de Gelo (Hyōton) | Clã **Yuki** (Capítulo 1) |
-| **Água + Terra** | Liberação de Madeira (Mokuton) | Clã **Senju** (Capítulo 1) ou enxerto celular |
+| **Água + Terra** | Liberação de Madeira (Mokuton) | Clã **Senju** (Capítulo 1) ou Células de Hashirama abaixo |
 | **Vento + Terra** | Liberação de Magnetismo (Jiton) | Apresentado abaixo |
 | **Terra + Relâmpago** | Liberação de Explosão (Bakuton) | Apresentado abaixo |
-| **Fogo + Terra** | Liberação de Lava (Yōton) | Desenvolvido com as regras do Capítulo 4 |
+| **Fogo + Terra** | Liberação de Lava (Yōton) | Apresentado abaixo |
+| **Fogo + Vento + Terra** | Liberação de Poeira (Jinton — Kekkei Tōta) | Apresentado abaixo (exige Chakra 7) |
 
 ---
 
-## Liberação de Madeira por Enxerto (Mokuton)
+## Células de Hashirama — Liberação de Madeira por Enxerto (Mokuton)
 **Requisitos:** Afinidades Água e Terra somadas a enxerto de células Senju (exige aprovação em teste de Vigor + Controle de Chakra com penalidade de 4 dados para não falecer na rejeição). Membros do clã Senju utilizam a sua própria Disciplina nativa.
 
 ### Disciplina (Níveis 1 a 5)
-- **1 — Germinação Espiritual** (passivo): Permite manipular vegetação rasteira. Suas técnicas elementais de Água e Terra custam 1 Ponto de Chakra a menos.
+- **1 — Vitalidade Implantada** (passivo): O DNA de Hashirama reforça seu organismo: soma **+2 Pontos de Chakra máximos**, recupera **+1 Ponto de Vida extra por dia** e suas técnicas de Água e Terra custam 1 Ponto de Chakra a menos.
 - **2 — Resistência Vegetal** (passivo): Suas construções de madeira recebem 1 ponto extra de Defesa e somam Pontos de Vida adicionais iguais ao Nível da Disciplina.
 - **3 — Drenagem de Raízes** (passivo): Qualquer adversário atado por sua madeira perde Pontos de Chakra iguais ao Nível da Disciplina por turno.
 - **4 — Pacificação de Bestas** (passivo): Concede 3 dados adicionais em rolagens de Pressão de Chakra contra Bestas com Cauda e Jinchūriki em Manto.
@@ -773,6 +865,83 @@ Estes poderes exigem a posse das **duas afinidades elementais**, **Chakra em val
 - Parada de dados: Destreza + Ninjutsu + 8 − Defesa de cada alvo.
 - Descrição: Uma estátua maciça de argila com desenho estilizado é jogada de grandes altitudes, explodindo em um cogumelo destrutivo que devasta vilas inteiras.
 - Efeito: Bônus de 8 dados em área cobrindo a Distância Longa. O conjurador deve estar posicionado a pelo menos uma zona de distância da borda para não ser atingido. Limitado a uma utilização por sessão.
+
+**Karura C4 (Kibaku Nendo: C4 Karura)** — Nível 5 · Custo 10 Pontos de Chakra
+- Requisitos: Liberação de Explosão 5, Ninjutsu 5.
+- Ações: 3 ações (demanda 1 turno de preparo prévio).
+- Parada de dados: Raciocínio + Ninjutsu + 7 − Defesa de cada alvo.
+- Descrição: Um boneco colossal de argila rompe-se em milhões de bombas microscópicas invisíveis no ar que desintegram quem as respira.
+- Efeito: Bônus de 7 dados em área cobrindo a Distância Média. Apenas Sharingan, Byakugan ou Sensor enxergam a nuvem. Um jutsu de **Relâmpago** aplicado no próprio corpo ou na área desarma as bombas. Limitado a uma utilização por sessão.
+
+**Arte Final C0 (Kibaku Nendo: C0)** — Nível 5 · Custo 10 Pontos de Chakra (+**Morte**)
+- Requisitos: Liberação de Explosão 5, Ninjutsu 5.
+- Ações: 3 ações.
+- Parada de dados: Destreza + Ninjutsu + 8 − Defesa de cada alvo (recebe +4 dados adicionais pelo sacrifício da própria vida).
+- Descrição: O artista devora a própria argila e se converte na explosão definitiva.
+- Efeito: Bônus total de **+12 dados** em área cobrindo até Distância Longa. O usuário **morre inevitavelmente** ao utilizar.
+
+---
+
+## Liberação de Lava (Yōton)
+**Requisitos:** Afinidades Fogo e Terra. Manifestada por Mei Terumī (Mizukage), Roshi e Kurotsuchi.
+
+### Disciplina (Níveis 1 a 5)
+- **1 — Calor de Magma** (passivo): Imune a calor extremo e à condição Queimando comum. Soma dados iguais ao Nível da Disciplina em técnicas de Lava.
+- **2 — Crosta Ardente** (passivo): Suas criações de lava ou cal endurecem no turno seguinte, prendendo quem tocar.
+- **3 — Armadura de Magma** (passivo): Desbloqueia a **Armadura de Lava**.
+- **4 — Terreno Derretido** (passivo): Suas técnicas de Lava transformam o chão da zona atingida em magma pela cena inteira (entrar ou permanecer custa 1 Ponto de Vida por turno).
+- **5 — Erupção** (passivo): Suas técnicas de Lava custam 1 Ponto de Chakra a menos e aplicam **Queimando** com 2 Pontos de Vida por turno.
+
+### Técnicas
+**Bola de Lava (Yōton: Yōkai no Jutsu)** — Nível 3 · Custo 6 Pontos de Chakra
+- Requisitos: Liberação de Lava 2, Ninjutsu 3.
+- Ações: 2 ações.
+- Parada de dados: Destreza + Ninjutsu + 3 − Defesa de cada alvo.
+- Descrição: Um jato de lava ácida derrete rocha e corrói armaduras.
+- Efeito: Bônus de 3 dados em área na Distância Curta. Alvos atingidos ficam **Queimando** e perdem 1 ponto de bônus de armadura pela cena.
+
+**Armadura de Lava (Yōton Chakura Mōdo)** — Nível 4 · Custo 8 Pontos de Chakra
+- Requisitos: Liberação de Lava 3, Taijutsu 3.
+- Ações: 2 ações.
+- Parada de dados: Nenhuma.
+- Descrição: Magma vivo cobre a pele do combatente.
+- Efeito: Durante uma cena, concede **+2 Defesa**, **+2 dados** em Taijutsu e qualquer inimigo que atacar você em alcance de Toque perde **1 Ponto de Vida** (Queimando).
+
+**Mar de Magma (Yōton: Kakazan)** — Nível 5 · Custo 10 Pontos de Chakra
+- Requisitos: Liberação de Lava 5, Ninjutsu 5.
+- Ações: 3 ações.
+- Parada de dados: Destreza + Ninjutsu + 7 − Defesa de cada alvo.
+- Descrição: Fontes de lava irrompem do solo e engolem o campo de batalha.
+- Efeito: Bônus de 7 dados em área cobrindo a Distância Média. Quem sofrer dano fica **Queimando** (2 Pontos de Vida por turno) e **Imobilizado** na rocha derretida por 1 turno.
+
+---
+
+## Liberação de Poeira (Jinton — Kekkei Tōta)
+**Requisitos:** Afinidades Fogo, Vento e Terra, **Chakra 7**, aprovação do Narrador. Arte lendária dos Tsuchikage de Iwa (Mū e Ōnoki).
+
+### Disciplina (Níveis 1 a 5)
+- **1 — Voo da Rocha** (passivo): Você manipula o próprio peso e **voa**, cruzando até duas zonas de distância por ação de movimento.
+- **2 — Mãos de Peso** (passivo): Desbloqueia **Rocha Ultraleve / Ultrapesada**. Concede dados extras iguais a metade do Nível da Disciplina (arredondada para cima) em testes de Força para sustentar ou mover cargas colossais (como rochas gigantes e meteoros).
+- **3 — Forma Geométrica** (passivo): Desbloqueia o **Desmantelamento Atômico**.
+- **4 — Quebra-Barreiras** (passivo): Suas técnicas de Poeira destroem imediatamente qualquer barreira ou construto de chakra de nível até o seu Nível da Disciplina ao atingir.
+- **5 — Poeira Absoluta** (passivo): Suas técnicas de Poeira custam 2 Pontos de Chakra a menos.
+
+### Técnicas
+**Rocha Ultraleve / Ultrapesada (Doton: Chō Keijūgan / Kajūgan)** — Nível 3 · Custo 6 Pontos de Chakra
+- Requisitos: Liberação de Poeira 2, Ninjutsu 3, alcance de Toque.
+- Ações: 2 ações.
+- Parada de dados: Destreza + Ninjutsu + 4 − Defesa do alvo (se hostil) ou nenhuma (em aliado ou objeto).
+- Descrição: Você remove ou multiplica o peso de quem toca — fazendo um gigante flutuar ou esmagando um adversário contra o solo.
+- Efeito: Escolha um modo por 1 cena (ou 1 turno por sucesso contra inimigos):
+  - **Ultraleve:** Um aliado ou objeto fica quase sem peso; o aliado ganha **voo** (cruza 2 zonas por movimento) e **+1 Defesa**.
+  - **Ultrapesada:** O inimigo fica **Imobilizado** (ou **Lento** com 1 sucesso) pelo peso esmagador; seus próprios golpes corporais com o braço pesado ganham **+3 dados**.
+
+**Desmantelamento Atômico (Jinton: Genkai Hakuri no Jutsu)** — Nível 5 · Custo 10 Pontos de Chakra
+- Requisitos: Liberação de Poeira 3, Ninjutsu 5.
+- Ações: 3 ações.
+- Parada de dados: Destreza + Ninjutsu + 8 − Defesa de cada alvo.
+- Descrição: Um cubo ou cone de luz branca entre as mãos reduz matéria e barreiras a pó microscópico.
+- Efeito: Bônus de 8 dados em área (linha até Distância Média ou zona de Distância Curta). Destrói barreiras de chakra (como Susanoo ou Parede de Terra) na área atingida. Limitado a uma utilização por cena.
 
 ---
 
@@ -904,7 +1073,7 @@ Artefatos consistem em armamentos e relíquias lendárias de **Qualidade 5**. El
 - Efeito: O usuário pronuncia o nome do oponente. Caso o alvo emita qualquer resposta vocal ou reação verbal e o atacante obtenha 1 ou mais sucessos, a vítima é sugada e selada no interior do jarro indefinidamente, surtindo efeito inclusive contra Bestas com Cauda. Limitado a uma ativação por sessão.
 
 **Bastão Nyoi (Kongōnyoi)**
-- Requisitos: Pacto com os Primatas, Invocação 5.
+- Requisitos: Pacto com os Primatas (Invocação 5 ou Mestre dos Elementos 4).
 - Parada de dados: Destreza + Armas Ninja + 4 − Defesa do alvo.
 - Descrição: O corpo impenetrável de Enma transformado em um bastão adamantino que estica a sua extensão sob comando mental.
 - Efeito: Bônus de 4 dados alcançando até Distância Curta. Usado como Reação, soma 2 pontos à Defesa do portador. A arma conversa ativamente, conferindo 1 dado adicional em tarefas de Raciocínio tático.
