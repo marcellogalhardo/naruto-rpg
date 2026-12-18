@@ -1102,33 +1102,33 @@ Artefatos consistem em armamentos e relíquias lendárias de **Qualidade 5**. El
 
 **Cutelo Decapitador (Kubikiribōchō)**
 - Requisitos: Força 4, Armas Ninja 3.
-- Parada de dados: Destreza + Armas Ninja + 4 − Defesa do alvo.
-- Descrição: A gigantesca espada lâmina-larga de Zabuza Momochi, dotada do poder de absorver ferro do sangue das vítimas para restaurar fraturas em seu metal.
-- Efeito: Bônus de 4 dados em Toque. Sempre que inflige dano em Pontos de Vida contra seres biológicos, a arma repara danos estruturais. O tamanho maciço da lâmina confere 1 ponto adicional de Defesa.
+- Parada de dados: Destreza + Armas Ninja + 5 − Defesa do alvo.
+- Descrição: A gigantesca espada lâmina-larga de Zabuza Momochi, dotada do poder de absorver o ferro do sangue das vítimas para se regenerar e jamais perder o fio.
+- Efeito: **+5 dados** em Toque (a lâmina de corte bruto mais pesada das Sete Espadas) e pode ser arremessada até Distância Curta. A lâmina larga concede **+1 Defesa** e **nunca quebra** enquanto houver sangue em combate. Contra alvos **Feridos Graves** (3 Pontos de Vida ou menos), **Caídos** ou **Imobilizados**, ganha **+1 dado adicional** (golpe de execução); sempre que causar dano em alvo com sangue, você recupera **1 Ponto de Chakra**.
 
 **Pele de Tubarão (Samehada)**
 - Requisitos: Chakra 7, Armas Ninja 3. A arma manifesta senciência própria e repele portadores indesejados através de espinhos no cabo.
 - Parada de dados: Destreza + Armas Ninja + 4 − Defesa do alvo.
 - Descrição: Uma criatura em formato de montante envolta em faixas que dilacera através de escamas predatórias e se alimenta da energia dos inimigos.
-- Efeito: Bônus de 4 dados em Toque. A cada acerto que cause dano, o alvo perde Pontos de Chakra equivalentes aos sucessos obtidos, e o portador recupera metade desse valor. Como Reação, o ninja pode interceptar um Ninjutsu somando 2 pontos à sua Defesa e absorvendo metade do custo de Pontos de Chakra gasto pelo agressor na técnica. **Fusão com Samehada:** gastando 2 ações e 6 Pontos de Chakra, você se funde à espada por 1 cena — respira debaixo d'água, sente chakra dentro da água (como Sensor 2), cruza 2 zonas por movimento submerso e drena **+2 Pontos de Chakra** adicionais por golpe.
+- Efeito: Bônus de 4 dados em Toque. A cada acerto que cause dano, o alvo perde Pontos de Chakra equivalentes aos sucessos obtidos, e o portador recupera metade desse valor. Como Reação, o ninja pode interceptar um Ninjutsu de nível até 4 somando 2 pontos à sua Defesa e absorvendo metade do custo de Pontos de Chakra gasto pelo agressor na técnica. **Fusão com Samehada:** gastando 2 ações e 6 Pontos de Chakra, você se funde à espada por 1 cena — respira debaixo d'água, sente chakra dentro da água (como Sensor 2), cruza 2 zonas por movimento submerso e drena **+2 Pontos de Chakra** adicionais por golpe.
 
 **Agulha de Costura (Nuibari)**
 - Requisitos: Destreza 4, Armas Ninja 3.
 - Parada de dados: Destreza + Armas Ninja + 3 − Defesa de cada alvo.
 - Descrição: Uma espada fina e longa como uma agulha de alfaiate, conectada a um carretel de arame de aço inquebrável.
-- Efeito: Bônus de 3 dados perfurando até três oponentes situados em linha contínua em Distância Curta. Inimigos que sofram dano em Pontos de Vida ficam atados na condição **Imobilizado** até que cortem os fios através de um teste de Força + Atletismo (tarefa Muito Difícil, com penalidade de 4 dados).
+- Efeito: Bônus de 3 dados perfurando até três oponentes situados em linha contínua em Distância Curta. Inimigos que sofram dano em Pontos de Vida ficam atados na condição **Imobilizado** até que cortem os fios através de um teste de Força + Atletismo (tarefa Difícil, com penalidade de 2 dados).
 
 **Racha-Elmo (Kabutowari)**
 - Requisitos: Força 4, Armas Ninja 3.
 - Parada de dados: Destreza + Armas Ninja + 4 − Defesa do alvo.
 - Descrição: Um conjunto de machado largo e martelo maciço interligados por corrente, projetado para esmagar qualquer barreira.
-- Efeito: Bônus de 4 dados em Toque. Conquistando 3 ou mais sucessos em uma investida contra um alvo protegido por armaduras pesadas, barreiras de terra ou Susanoo, o bônus de proteção temporária daquele anteparo é anulado até o término da cena.
+- Efeito: Bônus de 4 dados em Toque. Conquistando 3 ou mais sucessos em uma investida contra um alvo protegido por armadura ou barreira de nível até 4, o bônus de proteção daquele anteparo é anulado até o término da cena (contra Susanoo, anula o bônus de Defesa até o próximo turno do alvo).
 
 **Espada Explosiva (Shibuki)**
 - Requisitos: Armas Ninja 3, Fuinjutsu 1.
 - Parada de dados: Destreza + Armas Ninja + 3 − Defesa do alvo.
 - Descrição: Uma lâmina equipada com uma bobina contínua de pergaminhos carregados de etiquetas detonadoras.
-- Efeito: Bônus básico de 3 dados. O usuário pode gastar etiquetas integradas para elevar o ataque para 5 dados de bônus em área cobrindo a zona de Toque. A bobina carrega até dez cargas por missão.
+- Efeito: Bônus básico de 3 dados. O usuário pode gastar etiquetas integradas para elevar o ataque para 5 dados de bônus em área cobrindo a zona de Toque (você fica fora da explosão). A bobina carrega até dez cargas por missão.
 
 **Presas de Relâmpago (Kiba)**
 - Requisitos: Afinidade Relâmpago, Armas Ninja 3.
@@ -1148,7 +1148,7 @@ Artefatos consistem em armamentos e relíquias lendárias de **Qualidade 5**. El
 - Requisitos: Chakra 7, afinidade Vento.
 - Parada de dados: Destreza + Armas Ninja + 4 − Defesa do alvo.
 - Descrição: O leque cerimonial esculpido em carvalho sagrado de Madara Uchiha, capaz de canalizar rajadas violentas e rebater ninjutsus.
-- Efeito: Gastando a sua Reação e 2 Pontos de Chakra contra uma técnica de Ninjutsu de nível até 4, o usuário dissipa o ataque contra o seu corpo e rebate a técnica integralmente de volta contra o conjurador original.
+- Efeito: Gastando a sua Reação e 4 Pontos de Chakra contra uma técnica de Ninjutsu de nível até 4, o usuário dissipa o ataque contra o seu corpo e rebate a técnica integralmente de volta contra o conjurador original.
 
 **Leque de Folha de Bananeira (Bashōsen)**
 - Requisitos: Chakra 9.
@@ -1160,7 +1160,13 @@ Artefatos consistem em armamentos e relíquias lendárias de **Qualidade 5**. El
 - Requisitos: Chakra 9, Fuinjutsu 4.
 - Parada de dados: Presença + Fuinjutsu + 4 − Vontade do alvo.
 - Descrição: O recipiente colossal do Sábio que aprisiona instantaneamente qualquer ser que responda ao chamado de sua voz.
-- Efeito: O usuário pronuncia o nome do oponente. Caso o alvo emita qualquer resposta vocal ou reação verbal e o atacante obtenha 1 ou mais sucessos, a vítima é sugada e selada no interior do jarro indefinidamente, surtindo efeito inclusive contra Bestas com Cauda. Limitado a uma ativação por sessão.
+- Efeito: O usuário pronuncia o nome do oponente. Caso o alvo emita qualquer resposta vocal ou reação verbal e o atacante obtenha **2 ou mais sucessos**, a vítima é sugada e selada no interior do jarro indefinidamente, surtindo efeito inclusive contra Bestas com Cauda. Limitado a uma ativação por sessão.
+
+**Espada Kusanagi (Kusanagi no Tsurugi)**
+- Requisitos: Destreza 3, Armas Ninja 3. Lâmina lendária de Orochimaru (e versão de Sasuke).
+- Parada de dados: Destreza + Armas Ninja + 4 − Defesa do alvo.
+- Descrição: Uma espada quase indestrutível capaz de estender sua lâmina, flutuar sob controle mental e cortar quase qualquer defesa comum.
+- Efeito: **+4 dados** em Toque ou **Distância Curta** (estendendo a lâmina ou controlando-a à distância com 1 Ponto de Chakra por turno). Pode canalizar sua afinidade elemental sem precisar de Kenjutsu 2, e nunca quebra contra armas comuns.
 
 **Bastão Nyoi (Kongōnyoi)**
 - Requisitos: Pacto com os Primatas (Invocação 5 ou Mestre dos Elementos 4).
