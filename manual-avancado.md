@@ -1041,28 +1041,28 @@ Jogadores e Narradores podem elaborar jutsus inéditos e novas Disciplinas. Para
 
 ## Orçamento por Nível
 
-| Nível | Pontos de Efeito Disponíveis | Bônus de Ataque Máximo | Custo em Pontos de Chakra | Custo em Pontos de Experiência |
-|---|---|---|---|---|
-| Nível 1 | 3 pontos | +2 dados | 2 Pontos de Chakra | 3 Pontos de Experiência |
-| Nível 2 | 4 pontos | +3 dados | 4 Pontos de Chakra | 6 Pontos de Experiência |
-| Nível 3 | 5 pontos | +4 dados | 6 Pontos de Chakra | 9 Pontos de Experiência |
-| Nível 4 | 6 pontos | +6 dados | 8 Pontos de Chakra | 12 Pontos de Experiência |
-| Nível 5 | 7 pontos | +8 dados | 10 Pontos de Chakra | 15 Pontos de Experiência |
+| Nível | Pontos de Efeito | Bônus Base | Ações Padrão | Custo em PC | Custo em PE |
+|---|---|---|---|---|---|
+| Nível 1 | 3 pontos | +2 dados | 1 ação | 2 Pontos de Chakra | 3 Pontos de Experiência |
+| Nível 2 | 4 pontos | +3 dados | 1 ação | 4 Pontos de Chakra | 6 Pontos de Experiência |
+| Nível 3 | 5 pontos | +4 dados | 2 ações | 6 Pontos de Chakra | 9 Pontos de Experiência |
+| Nível 4 | 6 pontos | +6 dados | 2 ações | 8 Pontos de Chakra | 12 Pontos de Experiência |
+| Nível 5 | 7 pontos | +8 dados | 3 ações | 10 Pontos de Chakra | 15 Pontos de Experiência |
 
-Técnicas de Taijutsu custam **Pontos de Chakra iguais ao seu nível**. O desenvolvimento de Disciplinas consome os mesmos parâmetros seguindo a Régua de Poder do capítulo 5 do [Manual Básico](./manual-basico.md).
+Técnicas de Taijutsu custam **Pontos de Chakra iguais ao seu nível** e consomem **1 ação** (Níveis 1–3) ou **2 ações** (Níveis 4–5). O desenvolvimento de Disciplinas segue a Régua de Poder do capítulo 5 do [Manual Básico](./manual-basico.md).
 
 ## Efeitos (Consomem Pontos de Efeito)
 
 | Efeito Mecânico | Custo em Pontos |
 |---|---|
-| Ataque que provoca dano em Pontos de Vida (concede o bônus de dados básico do nível) | 2 pontos |
-| Concede 1 dado adicional de ataque (respeitando o teto máximo de +8 dados do sistema) | 2 pontos |
+| Ataque que provoca dano em Pontos de Vida (concede o bônus base do nível) | 2 pontos |
+| Concede +1 dado adicional de ataque (máximo +1 acima do bônus base do nível, nunca acima de +8) | 2 pontos |
 | Ataque com alcance em área (já inclui a redução padrão de 1 dado na parada) | 1 ponto |
 | Capacidade de atingir até 3 oponentes separados na mesma rolagem | 1 ponto |
 | Alcance em Distância Média ou Longa | 1 ponto |
-| Aplica uma condição leve: Caído, Lento ou Abalado | 1 ponto |
+| Aplica uma condição leve: Caído, Lento, Abalado ou Queimando | 1 ponto |
 | Aplica uma condição grave: Imobilizado, Cego ou Surdo | 2 pontos |
-| Aplica uma condição crítica: Paralisado ou Dormindo | 3 pontos |
+| Aplica uma condição crítica: Paralisado ou Dormindo (**apenas Nível 3+**) | 3 pontos |
 | Duração de 1 turno por sucesso alcançado | 1 ponto |
 | Duração sustentada pela cena inteira | 2 pontos |
 | Utilização como Reação protetora | 1 ponto |
@@ -1072,9 +1072,11 @@ Técnicas de Taijutsu custam **Pontos de Chakra iguais ao seu nível**. O desenv
 | Fornece 1 dado adicional em uma tarefa específica (máximo de 2 dados extras) | 1 ponto por dado |
 | Adiciona 1 ponto de Defesa ou Vontade temporária (máximo de 3 pontos adicionais) | 1 ponto por valor |
 | Não necessita de selos manuais para canalização | 1 ponto |
-| Redução no custo de tempo da técnica em 1 ação | 2 pontos |
+| Redução no custo de tempo da técnica em 1 ação (**mínimo 1 ação**, máx. 1 vez; apenas Nível 3+) | 2 pontos |
 
 ## Limitações (Concedem Pontos de Efeito Extras)
+
+Você pode somar no máximo **+2 pontos** vindos de Limitações por técnica (ou **+3 pontos** em técnicas de Nível 4 ou 5).
 
 | Limitação Estabelecida | Pontos Devolvidos |
 |---|---|
@@ -1087,10 +1089,12 @@ Técnicas de Taijutsu custam **Pontos de Chakra iguais ao seu nível**. O desenv
 | Funciona unicamente contra alvos sob condição prévia (no ar, sob solo molhado, paralisados) | +1 ponto |
 
 ## Diretrizes de Criação
-- O total gasto **não pode ultrapassar** os pontos de efeito do nível escolhido. Pontos não aproveitados são descartados.
+- O total gasto **não pode ultrapassar** os pontos de efeito do nível escolhido (somados ao teto de Limitações). Pontos não aproveitados são descartados.
 - **Nenhum poder ou jutsu ignora a Defesa.** O sistema de combate baseia-se na estabilidade da Defesa fixa.
 - O bônus máximo de dados de qualquer jutsu no sistema é de **+8 dados**.
 - A criação de uma técnica inédita exige sessões de treino dedicadas iguais ao nível pretendido, podendo o Narrador requerer testes de Inteligência + Ninjutsu ao final de cada arco.
+
+**Exemplo:** *Lança de Água (Suiton: Suisō)*, Nível 2 (4 pontos, 1 ação, 4 PC): Ataque que causa dano (2 pts, +3 dados) + Alcance em Distância Média (1 pt) + Aplica Caído (1 pt) = 4 pontos. Com Limitação de exigir fonte de água (+1 pt), sobra 1 ponto para aplicar também a condição Lento. Parada: `Destreza + Ninjutsu + 3 − Defesa do alvo`.
 
 ---
 
