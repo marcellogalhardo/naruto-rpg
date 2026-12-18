@@ -589,15 +589,37 @@ Cada vez que usar um poder do Mangekyō, role **Vigor + Vontade** (Difícil, −
 - Descrição: o destino decidido sem olhar nos olhos. A mente do alvo fica presa num instante que se repete para sempre.
 - Efeito: com 1+ sucesso em Toque ou Distância Curta, o alvo fica **Paralisado** pela cena, preso num ciclo mental. Liberar (Kai) e dano não quebram a ilusão; o alvo só sai se aceitar a própria derrota e desistir da luta (ou fora de combate, a critério do Narrador). O olho usado **cega para sempre**: −1 Percepção permanente e você perde um nível de Sharingan. Uma vez por olho.
 
-**Kamui** — Nível 5 · Custo 10 Pontos de Chakra
+**Kamui: Vórtice (Olho à Distância)** — Nível 5 · Custo 10 Pontos de Chakra
 
 - Requisitos: Mangekyō (Sharingan 4), Ninjutsu 5.
-- Ações: 3 ações (modo Vórtice) ou Reação (modo Intangível).
-- Parada: Destreza + Ninjutsu + 8 − Defesa do alvo (modo Vórtice) ou nenhuma como Reação (modo Intangível).
-- Descrição: um vórtice de espaço-tempo que suga o alvo ou envia o próprio corpo para outra dimensão.
-- Efeito: escolha um modo ao aprender (ou tenha os dois com ambos os olhos):
-  - **Vórtice (olho à distância):** ataque onde o olho vê até Distância Longa com **+8 dados**. Desgaste Ocular.
-  - **Intangível (olho de curto alcance):** após pagar a ativação na cena, use sua **Reação** (2 Pontos de Chakra) para anular **um ataque** físico ou elemental por completo. Você fica sólido no instante em que ataca (não pode atacar e ficar intangível no mesmo turno). Desgaste Ocular ao ativar na cena.
+- Ações: 3 ações.
+- Parada: Destreza + Ninjutsu + 8 − Defesa do alvo.
+- Descrição: um vórtice de espaço-tempo surge onde você foca o olhar, arrancando e sugando o alvo para a **Dimensão do Kamui**.
+- Efeito: ataque onde o olho vê até Distância Longa com **+8 dados**. Também pode apagar projéteis ou barreiras no caminho. Desgaste Ocular.
+
+**Kamui: Intangível (Olho Próximo)** — Nível 5 · Custo 10 Pontos de Chakra (+2 Pontos de Chakra por Reação)
+
+- Requisitos: Mangekyō (Sharingan 4), Ninjutsu 5.
+- Ações: Reação (após ativar na cena).
+- Parada: nenhuma.
+- Descrição: no instante do impacto, a parte atingida do seu corpo desliza para a **Dimensão do Kamui** e o golpe atravessa o vazio.
+- Efeito: após pagar 10 Pontos de Chakra para ativar na cena, use sua **Reação** (2 Pontos de Chakra) para anular **um ataque** físico ou elemental por completo. Você precisa ficar sólido no instante em que ataca (não pode atacar e ficar intangível no mesmo turno). Desgaste Ocular ao ativar na cena.
+
+**Kamui: Dimensão Selada (Transporte)** — Nível 5 · Custo 10 Pontos de Chakra
+
+- Requisitos: Mangekyō (Sharingan 4), Ninjutsu 5.
+- Ações: 3 ações.
+- Parada: Destreza + Ninjutsu + 6 − Defesa do alvo (em Toque) ou nenhuma para transportar a si mesmo.
+- Descrição: um espiral gira diante do seu olho e suga você ou quem você tocar para dentro da **Dimensão do Kamui**.
+- Efeito: envia você (ou 1 alvo tocado, se obtiver 2+ sucessos) para a **Dimensão do Kamui** — um plano selado e isolado do mundo real (invocações, Hiraishin e telepatia não entram nem saem de lá). Quem fica preso lá só retorna se o usuário do Kamui (ou o dono do outro olho par) o liberar; em combate, o alvo é removido da cena. Durante a sucção, você fica completamente sólido. Desgaste Ocular.
+
+**Kotoamatsukami** — Nível 5 · Custo 10 Pontos de Chakra
+
+- Requisitos: Mangekyō (Sharingan 4), Genjutsu 5. Técnica lendária de Shisui Uchiha.
+- Ações: 3 ações.
+- Parada: Manipulação + Genjutsu + 5 − Vontade do alvo (não exige contato visual).
+- Descrição: o Genjutsu supremo — reescreve a vontade do alvo sem que ele jamais suspeite estar sob ilusão.
+- Efeito: em Distância Curta ou Média, com 1+ sucesso, o alvo obedece a uma diretriz complexa como se fosse decisão própria. Ele não percebe a ilusão e não pode usar Liberar (apenas um Sensor ou Byakugan externo detecta a anomalia). **Recarga:** uma vez por arco de história. Desgaste Ocular.
 
 ## Hyūga
 
@@ -1100,7 +1122,7 @@ Técnicas de Kenjutsu são Taijutsu: custam Pontos de Chakra igual ao nível.
 
 ### Disciplina (níveis 1–5)
 
-- **1 — Sentir Chakra** (passivo): role Percepção + Prontidão para sentir quem tem chakra ativo até Distância Longa (Extrema no Nível 3). Você não é surpreendido por quem usa jutsu.
+- **1 — Sentir Chakra** (passivo): role Percepção + Prontidão para sentir quem tem chakra ativo até Distância Longa (Extrema no Nível 3; tocar o solo com os dedos, como Tobirama, permite contar exatamente quantos inimigos há na área). Você não é surpreendido por quem usa jutsu.
 - **2 — Ler Assinatura** (passivo): reconhece pessoas pelo chakra. Henge e Bunshin não enganam seu sentido.
 - **3 — Sentir a Mentira** (passivo): mudanças no chakra revelam emoção. **+Nível da Disciplina ÷ 2** (arredondado para cima) dados para notar mentira e **+1 Vontade** contra Genjutsu.
 - **4 — Reflexo** (passivo): você mantém sua Defesa normal e pode usar Reação contra ataques que **não vê**.
@@ -1713,6 +1735,30 @@ Todo ninja formado na Academia sabe estes quatro. Custo: **1 Ponto de Chakra** c
 - Descrição: rajada concentrada em lâmina invisível feita para fatiar barreiras e alvos à distância.
 - Efeito: **+4 dados** em Distância Média. Destrói barreiras de nível até 3 se causar 2+ sucessos.
 
+**Onda de Vácuo (Fūton: Shinkūha)**
+
+- Requisitos: Ninjutsu 3, Vento. Técnica de Danzō.
+- Ações: 2 ações.
+- Parada: Destreza + Ninjutsu + 3 − Defesa de cada alvo.
+- Descrição: um giro completo soprando uma lâmina circular de vácuo em 360 graus.
+- Efeito: **+3 dados** em **área** em Distância Curta ao seu redor. Alvos atingidos são empurrados 1 zona.
+
+**Rio de Lama (Doton: Doryū Taiga)**
+
+- Requisitos: Ninjutsu 3, Terra. Técnica clássica de Hiruzen Sarutobi.
+- Ações: 2 ações.
+- Parada: Destreza + Ninjutsu + 3 − Defesa de cada alvo.
+- Descrição: o solo sob os inimigos vira uma correnteza violenta de lama.
+- Efeito: **+3 dados** em **área** em Distância Curta. Quem sofrer dano é arrastado 1 zona e fica **Caído** e **Lento** por 1 turno.
+
+**Escuridão Falsa (Raiton: Gian)**
+
+- Requisitos: Ninjutsu 3, Relâmpago. Técnica de Kakuzu.
+- Ações: 2 ações.
+- Parada: Destreza + Ninjutsu + 4 − Defesa de cada alvo.
+- Descrição: uma lança de relâmpago disparada da boca que se divide em vários raios em pleno ar.
+- Efeito: **+4 dados** divididos em até **3 alvos** em Distância Média. Os atingidos **perdem a Reação** deste turno.
+
 **Clone Explosivo (Bunshin Daibakuha)**
 
 - Requisitos: Ninjutsu 3, Clone das Sombras.
@@ -1892,6 +1938,14 @@ Todo ninja formado na Academia sabe estes quatro. Custo: **1 Ponto de Chakra** c
 - Parada: Raciocínio + Ninjutsu + 7 − Defesa de cada alvo.
 - Descrição: um oceano inteiro cuspido pelo usuário que inunda o campo em um domo aquático.
 - Efeito: **+7 dados** em **área** cobrindo até Distância Média. O campo vira água profunda pela cena inteira: quem não caminha na água fica **Lento**.
+
+**Grande Tubarão Absorvedor (Suiton: Daikōdan no Jutsu)**
+
+- Requisitos: Ninjutsu 5, Água, Chakra 9. Técnica suprema de Kisame Hoshigaki.
+- Ações: 3 ações.
+- Parada: Destreza + Ninjutsu + 8 − Defesa do alvo.
+- Descrição: um tubarão gigante de água que devora o chakra dos jutsus lançados contra ele para crescer ainda mais.
+- Efeito: **+8 dados** em Distância Média. Se colidir com um Ninjutsu inimigo de nível até 4, absorve a técnica inimiga e você recupera metade do custo em Pontos de Chakra dela.
 
 **Mar de Chamas (Katon: Hi no Umi)**
 
@@ -2264,6 +2318,14 @@ Selos usam **Inteligência + Fuinjutsu**. Cura usa **Inteligência + Medicina**.
 - Descrição: fórmula que armazena ferramentas, mantimentos ou água dentro de pergaminhos.
 - Efeito: armazena equipamentos em pergaminhos selados para invocação rápida.
 
+**Selo da Língua (Zekka Konzetsu no In)**
+
+- Requisitos: Fuinjutsu 2. Selo secreto da Raiz (Danzō).
+- Ações: 1 ação (fora de combate ou em alvo preso).
+- Parada: Inteligência + Fuinjutsu.
+- Descrição: marca gravada na língua que impede o portador de revelar segredos da organização.
+- Efeito: se o marcado tentar falar ou escrever o segredo selado, fica **Paralisado** por 1 turno e não consegue comunicar a informação. Só sai com a morte do conjurador ou Fuinjutsu 4.
+
 ### Nível 3 — custo 6 Pontos de Chakra
 
 **Selo dos Cinco Elementos (Gogyō Fūin)**
@@ -2298,6 +2360,14 @@ Selos usam **Inteligência + Fuinjutsu**. Cura usa **Inteligência + Medicina**.
 - Descrição: correntes metálicas de pura energia que brotam do dorso e prendem o alvo.
 - Efeito: **+4 dados** em Distância Curta. O alvo fica **Imobilizado** por 1 turno por sucesso e perde 1 Ponto de Chakra por turno.
 
+**Selo de Contrato (Keiyaku Fūin)**
+
+- Requisitos: Fuinjutsu 3. Técnica de Minato Namikaze.
+- Ações: 2 ações.
+- Parada: Inteligência + Fuinjutsu + 2 − Defesa do alvo.
+- Descrição: um selo aplicado no peito do invocador que corta imediatamente o elo dele com sua criatura.
+- Efeito: em Toque, com 1+ sucesso, quebra o controle do alvo sobre qualquer **Invocação** ou **Besta com Cauda** sob o comando dele.
+
 ### Nível 4 — custo 8 Pontos de Chakra
 
 **Formação Violeta de Chamas (Shishienjin)**
@@ -2316,6 +2386,22 @@ Selos usam **Inteligência + Fuinjutsu**. Cura usa **Inteligência + Medicina**.
 - Descrição: estimulação forçada da divisão celular que reconstrói órgãos e tecidos danificados.
 - Efeito: cura **2 Pontos de Vida por sucesso** e reconstrói membros arrancados com 3+ sucessos.
 
+**Barreira de Espaço-Tempo (Jikūkan Kekkai)**
+
+- Requisitos: Fuinjutsu 4, Deus do Trovão Voador (Hiraishin). Técnica de Minato Namikaze.
+- Ações: Reação.
+- Parada: nenhuma.
+- Descrição: uma fórmula espacial se abre diante do golpe e teleporta o ataque inteiro para longe.
+- Efeito: uma vez por cena, anula completamente **1 ataque ou jutsu** (mesmo em área ou Nível 5) contra você ou sua zona, desviando o impacto para outra marca de Hiraishin sua em outro local.
+
+**Corte do Deus do Trovão (Hiraishin Giri)**
+
+- Requisitos: Fuinjutsu 4, Armas Ninja 3, Deus do Trovão Voador (Hiraishin). Técnica de Tobirama Senju.
+- Ações: 2 ações.
+- Parada: Destreza + Armas Ninja + 6 − Defesa do alvo.
+- Descrição: um salto instantâneo para uma marca acompanhado de um corte letal antes que o olho acompanhe.
+- Efeito: salta para uma marca sua e ataca em Toque com **+6 dados**; o alvo não pode usar Esquiva ativa contra este golpe.
+
 ### Nível 5 — custo 10 Pontos de Chakra
 
 **Selo do Ceifador (Shiki Fūjin)**
@@ -2333,6 +2419,22 @@ Selos usam **Inteligência + Fuinjutsu**. Cura usa **Inteligência + Medicina**.
 - Parada: nenhuma para se mover. Destreza + Fuinjutsu para marcar um alvo.
 - Descrição: técnica de espaço-tempo que move o shinobi instantaneamente para coordenadas previamente marcadas.
 - Efeito: teletransporte para qualquer fórmula de selo ativa como **ação livre** (até Controle de Chakra vezes por turno). Seu primeiro ataque logo após saltar ganha **+2 dados**. Custo: 2 Pontos de Chakra por salto após o primeiro no turno.
+
+**Etiquetas Multiplicadoras (Gojō Kibaku Fuda)**
+
+- Requisitos: Fuinjutsu 5, corpo descartável ou clone em Toque. Técnica de Tobirama Senju.
+- Ações: 3 ações.
+- Parada: Inteligência + Fuinjutsu + 7 − Defesa de cada alvo.
+- Descrição: uma etiqueta explosiva invoca novas etiquetas em cadeia sem parar, varrendo toda a zona.
+- Efeito: **+7 dados** em **área** na Distância Média; no turno seguinte, a cadeia explode de novo automaticamente na mesma zona com **+5 dados** em área.
+
+**Selo dos Quatro Símbolos Reverso (Ura Shishō Fūin)**
+
+- Requisitos: Fuinjutsu 5 (preparado no corpo fora de combate). Técnica de Danzō Shimura.
+- Ações: Reação ao cair a 0 Pontos de Vida.
+- Parada: Inteligência + Fuinjutsu + 6 − Defesa de cada alvo.
+- Descrição: um selo gravado no peito que se abre em uma esfera negra ao morrer, sugando inimigos para dentro do cadáver.
+- Efeito: dispara em **área** na Distância Curta; quem sofrer 2+ sucessos é selado permanentemente dentro do seu corpo. Você **morre inevitavelmente** ao ativar.
 
 **Selo da Força de Cem (Byakugō no In)** — Nível 5 · Custo 0
 

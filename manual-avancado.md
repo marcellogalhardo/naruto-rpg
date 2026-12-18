@@ -789,6 +789,34 @@ Técnicas únicas ou proibidas do mangá (como as artes da Akatsuki). Não são 
 - Descrição: Um caixão emerge do solo trazendo um ninja falecido como guerreiro imortal sob controle.
 - Efeito: Invoca um ninja morto com a ficha dele. Ele regenera **2 Pontos de Vida por turno**, não sofre Exaustão e só é detido por **selamento** (Fuinjutsu) ou cancelando a técnica no invocador. Em mesa, utilize como recurso de vilão ou marco de campanha (máximo de 1 invocado ativo sob controle em combate).
 
+**Teia de Aranha (Kumo Shibari)** — Nível 2 · Custo 4 Pontos de Chakra
+- Requisitos: Ninjutsu 2, Controle de Chakra 2. Arte de Kidōmaru (Quarteto do Som).
+- Ações: 1 ação.
+- Parada de dados: Destreza + Ninjutsu + 2 − Defesa de cada alvo.
+- Descrição: Fios de teia reforçados com chakra envolvem a zona inteira como uma rede quase inquebrável.
+- Efeito: Área na Distância Curta. Alvos que sofrerem 1+ sucesso ficam **Imobilizados** por 1 turno por sucesso (escapar por força bruta sofre −2 dados; jutsus cortantes de Vento ou Fogo cortam normalmente).
+
+**Ouro Pegajoso (Kumo Nenkin)** — Nível 3 · Custo 6 Pontos de Chakra
+- Requisitos: Ninjutsu 3, Armas Ninja 3. Arte de Kidōmaru (Quarteto do Som).
+- Ações: 2 ações.
+- Parada de dados: Destreza + Armas Ninja + 4 − Defesa do alvo (no modo arco).
+- Descrição: Secreção dourada que endurece instantaneamente em metal flexível para formar armadura ou arco de longo alcance.
+- Efeito: Por 1 cena, escolha **Armadura Dourada** (**+2 Defesa**, reduz dano de ataques físicos comuns em 1 Ponto de Vida no primeiro golpe por rodada) ou **Arco Dourado** (disparos com **+4 dados** até Distância Longa).
+
+**Transformação Sábia (Senninka)** — Nível 3 · Custo 6 Pontos de Chakra
+- Requisitos: Vigor 3, Controle de Chakra 2, linhagem do clã de Jūgo (origem natural do Selo Amaldiçoado).
+- Ações: 2 ações.
+- Parada de dados: Nenhuma (ativação).
+- Descrição: O corpo absorve energia natural sem treino sábio e se muta em pistões, lâminas e couraça orgânica.
+- Efeito: Por 1 cena, concede **+2 Defesa**, **+3 dados** em Taijutsu e movimento que cruza 2 zonas por ação. **Fraqueza — Impulso Assassino:** no início de cada turno transformado, role **Vontade** (Difícil, −2 dados); se falhar, você ataca o ser mais próximo (aliado ou inimigo) neste turno.
+
+**Ataque dos Irmãos Gêmeos (Sōma no Kō)** — Nível 4 · Custo 8 Pontos de Chakra
+- Requisitos: Ninjutsu 4, Medicina 2, permissão do Narrador. Kekkei Genkai raro de Sakon e Ukon (Quarteto do Som).
+- Ações: 2 ações.
+- Parada de dados: Destreza + Ninjutsu + 5 − Defesa do alvo.
+- Descrição: Você dissolve as próprias células e se funde ao corpo do adversário para destruí-lo por dentro.
+- Efeito: Em Toque, com 1+ sucesso, você entra no corpo do alvo por 1 turno por sucesso. No início de cada turno fundido, o alvo perde **2 Pontos de Vida** diretos por destruição celular; qualquer dano que o hospedeiro sofrer durante a fusão também atinge você pela metade.
+
 ---
 
 # Capítulo 3: Combinação de Afinidades (Kekkei Genkai e Kekkei Tōta)
